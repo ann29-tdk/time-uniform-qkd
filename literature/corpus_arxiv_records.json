@@ -1,0 +1,1818 @@
+[
+ {
+  "id": "2410.18646v1",
+  "title": "Metro-scale QKD using multimode fiber",
+  "authors": [
+   "Adam Brzosko",
+   "Robert I Woodward",
+   "Yuen San Lo",
+   "Mirko Pittaluga",
+   "Peter Raymond Smith",
+   "James F Dynes",
+   "Andrew J Shields"
+  ],
+  "published": "2024-10-24T11:18:51Z",
+  "updated": "2024-10-24T11:18:51Z",
+  "summary": "We report a proof-of-principle realisation of a decoy-state BB84 QKD protocol with phase encoding over a record-breaking 17 km of MMF at a rate of 193 kbits/s, as well as over 1 Mbit/s at a distance of 1 km. These results suggest that QKD can be deployed over MMF in metropolitan-scale telecommunication connections. Such MMF metropolitan networks are ubiquitous - thus this advance could pave the way to wide scale metropolitan deployment. We also assess the advantages of adapting the OM3 channel using mode-matching photonic lanterns on the QBER, signal gain, and key rate and compare different encoding techniques in light of MMF propagation effects. This work confirms the suitability of current QKD technology for use in existing MMF links, unlocking new opportunities for quantum applications using legacy fibre.",
+  "comment": "9 pages, 6 figures, published in Optica Quantum",
+  "journal_ref": "Optica Quantum 2, 365-370 (2024)",
+  "doi": "10.1364/OPTICAQ.534258",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2411.13943v1",
+  "title": "Independent Optical Frequency Combs Powered 546 km Field Test of Twin-Field Quantum Key Distribution",
+  "authors": [
+   "Lai Zhou",
+   "Jinping Lin",
+   "Chengfang Ge",
+   "Yuanbin Fan",
+   "Zhiliang Yuan",
+   "Hao Dong",
+   "Yang Liu",
+   "Di Ma",
+   "Jiu-Peng Chen",
+   "Cong Jiang",
+   "Xiang-Bin Wang",
+   "Li-Xing You",
+   "Qiang Zhang",
+   "Jian-Wei Pan"
+  ],
+  "published": "2024-11-21T08:54:03Z",
+  "updated": "2024-11-21T08:54:03Z",
+  "summary": "Owing to its repeater-like rate-loss scaling, twin-field quantum key distribution (TF-QKD) has repeatedly exhibited in laboratory its superiority for secure communication over record fiber lengths. Field trials pose a new set of challenges however, which must be addressed before the technology's roll-out into real-world. Here, we verify in field the viability of using independent optical frequency combs -- installed at sites separated by a straight-line distance of 300~km -- to achieve a versatile TF-QKD setup that has no need for optical frequency dissemination and thus enables an open and network-friendly fiber configuration. Over 546 and 603 km symmetric links, we record a finite-size secure key rate (SKR) of 0.53~bit/s and an asymptotic SKR of 0.12 bit/s, respectively. Of practical importance, the setup is demonstrated to support 44~km fiber asymmetry in the 452 km link. Our work marks an important step towards incorporation of long-haul fiber links into large quantum networks.",
+  "comment": "To appear in Physical Review Applied",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "physics.app-ph",
+   "physics.optics"
+  ]
+ },
+ {
+  "id": "2509.04140v1",
+  "title": "Efficient QKD in Non-Ideal Scenarios with User-Defined Output Length Requirements",
+  "authors": [
+   "Andr\u00e9s Mart\u00edn-Megino",
+   "Blanca L\u00f3pez",
+   "Iv\u00e1n Vidal Fern\u00e1ndez",
+   "Francisco Valera Pintor"
+  ],
+  "published": "2025-09-04T12:11:05Z",
+  "updated": "2025-09-04T12:11:05Z",
+  "summary": "Quantum Key Distribution (QKD) enables two parties to securely share encryption keys by leveraging the principles of quantum mechanics, offering protection against eavesdropping. In practical implementations, QKD systems often rely on a layered architecture where a key manager stores secret key material in a buffer and delivers it to higher communication layers as needed. However, this buffer can be depleted under high demand, requiring efficient replenishment strategies that minimize resource waste. Given the importance of optimizing time and resources in quantum cryptography protocols, we introduce a variable-length adaptation of the BB84 protocol designed to meet user-defined output key length constraints in non-ideal scenarios. We present a method for dynamically configuring the protocol's initial parameters to generate secret keys of a desired length. To validate our approach, we developed simulation tools to model general QKD networks and discrete-variable protocols. These tools were used to implement and evaluate our strategies, which were developed within the BB84 framework but can be extended to other QKD protocols under reasonable assumptions. The results highlight their usefulness in optimizing quantum resource usage and supporting key management, contributing to the long-term goal of scaling and strengthening secure quantum networks.",
+  "comment": "21 pages, 7 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2603.18097v1",
+  "title": "One Key Good, L Keys Better: List Decoding Meets Quantum Privacy Amplification",
+  "authors": [
+   "Prateek P. Kulkarni"
+  ],
+  "published": "2026-03-18T10:37:05Z",
+  "updated": "2026-03-18T10:37:05Z",
+  "summary": "We introduce list privacy amplification (LPA), a relaxation of the final step of quantum key distribution (QKD) in which Alice and Bob extract a list of $L$ candidate keys from a raw string correlated with an eavesdropper Eve, with the guarantee that at least one key is perfectly secret while Eve cannot identify which. This parallels list decoding in error-correcting codes: relaxing unique decoding to list decoding increases the decoding radius; analogously, list extraction increases achievable key length beyond the standard quantum leftover hash lemma (QLHL). Within the abstract cryptography framework, we formalise LPA and prove the \\emph{Quantum List Leftover Hash Lemma} (QLLHL): an $L$-list of $\\ell$-bit keys can be extracted from an $n$-bit source with smooth min-entropy $k$ iff \\[ \\ell \\le k + \\log L - 2\\log(1/\u03b5) - 3, \\] yielding a tight additive $\\log L$ gain over QLHL. This gain arises because the index of the secure key is chosen after hashing and hidden from Eve, effectively contributing $\\log L$ bits of entropy. Applying QLLHL to BB84-type QKD, a list size $L = 2^{\u03b1n'}$ increases the tolerable phase-error threshold from $h^{-1}(1 - h(e_b))$ to $h^{-1}(1 - h(e_b) + \u03b1)$, exceeding the standard $\\approx 11\\%$ bound for any $\u03b1> 0$. We prove tightness via a matching intercept-resend attack, establish composability with Wegman--Carter authentication, and present two constructions: a polynomial inner-product hash over $\\mathbb{F}_{2^m}$ and a Toeplitz-based variant, running in $O(nL)$ and $O(nL \\log n)$ time.",
+  "comment": "18 pages",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2504.08298v1",
+  "title": "Gigabit-rate Quantum Key Distribution on Integrated Photonic Chips",
+  "authors": [
+   "Si Qi Ng",
+   "Florian Kanitschar",
+   "Gong Zhang",
+   "Chao Wang"
+  ],
+  "published": "2025-04-11T06:57:16Z",
+  "updated": "2025-04-11T06:57:16Z",
+  "summary": "Quantum key distribution (QKD) provides information-theoretic security guaranteed by the laws of quantum mechanics, making it resistant to future computational threats, including quantum computers. While QKD technology shows great promise, its widespread adoption depends heavily on its usability and viability, with key rate performance and cost-effectiveness serving as critical evaluation metrics. In this work, we report an integrated silicon photonics-based QKD system that achieves a secret key rate of 1.213 Gbit per second over a metropolitan distance of 10 km with polarization multiplexing. Our contributions are twofold. First, in the quantum optical layer, we developed an on-chip quantum transmitter and an efficient quantum receiver that operate at 40 Gbaud/s at room temperature. Second, we designed a discrete-modulated continuous variable (DM CV) QKD implementation with efficient information reconciliation based on polar codes, enabling potentially high-throughput real-time data processing. Our results demonstrate a practical QKD solution that combines high performance with cost efficiency. We anticipate this research will pave the way for large-scale quantum secure networks.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2602.08114v1",
+  "title": "An efficient method for spot-checking quantum properties with sequential trials",
+  "authors": [
+   "Yanbao Zhang",
+   "Akshay Seshadri",
+   "Emanuel Knill"
+  ],
+  "published": "2026-02-08T20:37:52Z",
+  "updated": "2026-02-08T20:37:52Z",
+  "summary": "In practical situations, the reliability of quantum resources can be compromised due to complex generation processes or adversarial manipulations during transmission. Consequently, the trials generated sequentially in an experiment may exhibit non-independent and non-identically distributed (non-i.i.d.) behavior. This non-i.i.d. behavior can introduce security concerns and result in faulty estimates when performing information tasks such as quantum key distribution, self-testing, verifiable quantum computation, and resource allocation in quantum networks. To certify the performance of such tasks, one can make a random decision in each trial, either spot-checking some desired property or utilizing the quantum resource for the given task. However, a general method for certification with a sequence of non-i.i.d. spot-checking trials is still missing. Here, we develop such a method. This method not only works efficiently with a finite number of trials but also yields asymptotically tight certificates of performance. Our analysis shows that even as the total number of trials approaches infinity, only a constant number of trials needs to be spot-checked on average to certify the average performance of the remaining trials at a specified confidence level.",
+  "comment": "42 pages, 5 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "physics.data-an"
+  ]
+ },
+ {
+  "id": "2502.05382v1",
+  "title": "Improved finite-size effects in QKD protocols with applications to decoy-state QKD",
+  "authors": [
+   "Lars Kamin",
+   "Devashish Tupkary",
+   "Norbert L\u00fctkenhaus"
+  ],
+  "published": "2025-02-07T23:37:50Z",
+  "updated": "2025-02-07T23:37:50Z",
+  "summary": "We present a finite-size security proof for generic quantum key distribution protocols against independent and identically distributed collective attacks and extend it to coherent attacks using the postselection technique. This work introduces two significant improvements over previous results. First, we achieve tighter finite-size key rates by employing refined concentration inequalities in the acceptance testing phase. Second, we improve second-order correction terms in the key rate expression, by reducing them to scale with the number of sifted rounds rather than the total number of protocol rounds. We apply these advancements to compute finite-size key rates for a qubit and decoy-state BB84 protocol, accommodating arbitrary protocol parameters. Finally, we extend our finite-size security proof to coherent attacks and variable-length protocols and present our results for the decoy-state 4-6 protocol incorporating imperfections such as unequal intensity settings.",
+  "comment": "30 pages, 6 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2607.17690v2",
+  "title": "Quantum Key Distribution Beyond Stationary Channels",
+  "authors": [
+   "Vaisakh Mannalath",
+   "V\u00edctor Zapatero",
+   "Kiyoshi Tamaki",
+   "Marcos Curty"
+  ],
+  "published": "2026-07-20T08:38:13Z",
+  "updated": "2026-08-03T11:28:58Z",
+  "summary": "Quantum key distribution (QKD) over non-stationary channels, such as satellite links, is characterized by short, high-loss, and strongly fluctuating transmission windows that produce sparse detection events. In many QKD protocols, these data must be analyzed using non-IID statistical inequalities, yet existing methods either become loose for small sample sizes or heavily rely on fine-tuning, yielding poor estimates when the optical channel is mis-modeled. Using mixture martingale techniques, we introduce tight concentration inequalities that retain sharpness when the channel model is accurate, while remaining robust to model mismatch. In realistic simulations of satellite QKD with fluctuating loss, the resulting bounds can reduce the minimum required number of transmitted signals by more than $70\\%$.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2609.35205v1",
+  "title": "OT-PCA: New Key-Recovery Plaintext-Checking Oracle Based Side-Channel Attacks on HQC with Offline Templates",
+  "authors": [
+   "Haiyue Dong",
+   "Qian Guo"
+  ],
+  "published": "2026-09-28T14:00:33Z",
+  "updated": "2026-09-28T14:00:33Z",
+  "summary": "In this paper, we introduce OT-PCA, a novel approach for conducting Plaintext-Checking (PC) oracle based side-channel attacks, specifically designed for Hamming Quasi-Cyclic (HQC). By calling the publicly accessible HQC decoder, we build offline templates that enable efficient extraction of soft information for hundreds of secret positions with just a single PC oracle call. Our method addresses critical challenges in optimizing key-related information extraction, including maximizing decryption output entropy and ensuring error pattern independence, through the use of genetic-style algorithms. Extensive simulations demonstrate that our new attack method significantly reduces the required number of oracle calls, achieving a 2.4-fold decrease for hqc-128 and even greater reductions for hqc-192 and hqc-256 compared to current state-of-the-art methods. Notably, the attack shows strong resilience against inaccuracy in the PC oracle-when the oracle accuracy decreases to 95%, the reduction factor in oracle call requirements increases to 7.6 for hqc-128. Lastly, a real-world evaluation conducted using power analysis on a platform with an ARM Cortex-M4 microcontroller validates the practical applicability and effectiveness of our approach.",
+  "comment": null,
+  "journal_ref": "IACR Transactions on Cryptographic Hardware and Embedded Systems (TCHES), 2025(1), 251-274, 2025",
+  "doi": "10.46586/tches.v2025.i1.251-274",
+  "categories": [
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2609.38945v1",
+  "title": "Certified Randomness with Optimal Rate",
+  "authors": [
+   "Siddhartha Jain",
+   "Saachi Mutreja",
+   "Bhaskar Roberts"
+  ],
+  "published": "2026-09-30T04:16:27Z",
+  "updated": "2026-09-30T04:16:27Z",
+  "summary": "The generation of certified random bits is an emerging near-term application of quantum computers. Potential applications, such as randomness beacons and CRS generation, require nearly uniform randomness, whose rate (the ratio of min-entropy to bitlength) is ~ 1. However, existing protocols for certified randomness either produce weakly random strings with rate o(1), or they require a trusted random seed. We show how to certify randomness with the optimal rate ~ 1 without requiring any trusted randomness from the verifier. Our protocol is secure unconditionally in the quantum random oracle model (QROM). This improves the result of Coladangelo et al., who certified weakly random strings unconditionally in the QROM, and answers a question posed by Aaronson and Hung. We also define and construct a proof of conditional min-entropy, which certifies optimal min-entropy even conditioned on an adversarially chosen transcript. We show an application of this primitive to randomness beacons, where each pulse should have high min-entropy conditioned on all previous messages.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2611.17265v1",
+  "title": "A deployed four-city entanglement-based QKD network with real-time key delivery, benchmarked against finite-key security bounds",
+  "authors": [
+   "Gilberto Borges",
+   "Saeid Salari",
+   "Ekta Panwar",
+   "Samgeeth Puliyil",
+   "Kartik Kakade",
+   "Peter Rap\u010dan",
+   "Mario Ziman",
+   "Djeylan Aktas"
+  ],
+  "published": "2026-11-12T18:45:08Z",
+  "updated": "2026-11-12T18:45:08Z",
+  "summary": "Quantum key distribution (QKD) generates shared secret keys whose security rests on the laws of physics rather than on computational assumptions. We report the entanglement-based segment of the Slovak national quantum communication infrastructure, connecting four cities in western Slovakia over deployed telecommunication fiber. Polarization-entangled photons generated at a central node are passively routed by wavelength to form a trusted-node-free, fully meshed sub-network of three cities, with the fourth connected through the central node and all links operated simultaneously. We also introduce a matrix formalism for passive wavelength routing that enables the algorithmic construction of uniquely and fully connected topologies. Unlike most previous demonstrations, which estimate key rates from raw coincidences, all rates reported here are obtained after the complete post-processing chain, with keys delivered in real time via ETSI GS QKD 014. With partial non-local chromatic dispersion compensation, we obtain 13.5 bit/s over 109 km, and 4.3 bit/s over 32.1 dB of accumulated loss between two cities without a direct fiber link. Benchmarking against finite-key security bounds shows that the implemented heuristic privacy amplification can exceed the finite-key bound, and that replacing detect-and-discard with error correction would increase the finite-key rate by a factor of 4.1-6.6, and yield a positive finite-key rate on the 142.9 km link where the implemented scheme yields none.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "physics.optics"
+  ]
+ },
+ {
+  "id": "2609.09847v1",
+  "title": "Simple QKD keyrate computations from tangent-line bounds",
+  "authors": [
+   "Jun Hui Goh",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2026-09-09T07:56:10Z",
+  "updated": "2026-09-09T07:56:10Z",
+  "summary": "Recent work in quantum key distribution (QKD) has yielded finite-size keyrates based on convex optimisation problems, using the framework of entropy accumulation. Multiple solvers have been developed to address these optimisations in recent years, but have been based on a somewhat elaborate framework using sophisticated algorithms, in order to accommodate a broad range of QKD protocols. In this work, we note that for basic QKD protocols such as qubit BB84, the keyrates can be easily computed using off-the-shelf solvers instead, by obtaining suitable tangent lines to lower bound terms in the objective function. We compute the resulting finite-size keyrates and compare them to previous work. Moreover, we extend this approach to the six-state protocol, by deriving closed-form expressions for the single-round R\u00e9nyi entropies in the protocol. This should facilitate subsequent study of the six-state protocol via entropy accumulation.",
+  "comment": "19 pages, 9 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2611.39984v1",
+  "title": "Correlated Failures in Hybrid Post-Quantum and Quantum Key Distribution: A Formal Security Model",
+  "authors": [
+   "Mona Alotaibi",
+   "Noora Fetais",
+   "Saif Al-Kuwari"
+  ],
+  "published": "2026-11-29T19:05:11Z",
+  "updated": "2026-11-29T19:05:11Z",
+  "summary": "Defense in depth is possible with hybrid key exchange systems that combine post-quantum cryptography and quantum key exchange. Previous research has produced cryptographic security guaranties for a hybrid key exchange system that are at least as robust as those for its best component but has not examined its defense in depth. This study addresses that gap using a security model. A joint probability distribution represents security concerns for components of the hybrid key exchange system, such as cryptographic assumptions, physical systems, authentication keys, client and server computers, and human users. A key indistinguishability game model reveals the key at each tier if a component is compromised. Proven bounds link the hybrid system's key's maximal distinguishing advantage to the probability of both layers' keys being disclosed up to tiny cryptographic terms. Using a shared-cause dependence parameter limits the security gains from adding a second layer to one bit. With shared causes, total security is limited by -log shared-cause probability and extra security bits from a second layer by log2(1+a_P/c), where a_P and c represent PQC-specific and shared-cause compromise probabilities. If the shared-cause probability exceeds the post-quantum layer failure probability, a second layer can only add one bit of protection. Research indicates that a fail-open hybrid of PQC and QKD, with PQC as a backup for QKD, provides no additional security benefits and evaluates the security of the system without using postquantum cryptography. The same approach applies and gives 33 bits of security per block of the QKD protocol for a finite-key parameter of epsilon_Q = 10^-10 in the QKD protocol. This is far below the 128-bit security level that might be assumed.",
+  "comment": "19 pages, 2 figures, 4 tables",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2408.15758v1",
+  "title": "Performance of Cascade and LDPC-codes for Information Reconciliation on Industrial Quantum Key Distribution Systems",
+  "authors": [
+   "Ronny M\u00fcller",
+   "Claudia De Lazzari",
+   "Fernando Chirici",
+   "Ilaria Vagniluca",
+   "Leif Katsuo Oxenl\u00f8we",
+   "S\u00f8ren Forchhammer",
+   "Alessandro Zavatta",
+   "Davide Bacco"
+  ],
+  "published": "2024-08-28T12:51:03Z",
+  "updated": "2024-08-28T12:51:03Z",
+  "summary": "Information Reconciliation is a critical component of Quantum Key Distribution, ensuring that mismatches between Alice's and Bob's keys are corrected. In this study, we analyze, simulate, optimize, and compare the performance of two prevalent algorithms used for Information Reconciliation: Cascade and LDPC codes in combination with the Blind protocol. We focus on their applicability in practical and industrial settings, operating in realistic and application-close conditions. The results are further validated through evaluation on a live industrial QKD system.",
+  "comment": "31 pages, 11 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2603.27278v1",
+  "title": "Quantum Bit Error Rate Analysis in BB84 Quantum Key Distribution: Measurement, Statistical Estimation, and Eavesdropping Detection",
+  "authors": [
+   "Jaydeep Rath",
+   "Prajwal Panth",
+   "P. S. N. Bhaskar"
+  ],
+  "published": "2026-03-28T14:19:41Z",
+  "updated": "2026-03-28T14:19:41Z",
+  "summary": "Quantum Key Distribution (QKD) provides information-theoretic security by exploiting the principles of quantum mechanics. Among QKD protocols, the BB84 scheme remains the most widely adopted for both theoretical research and practical implementation. A critical parameter determining the reliability and security of BB84 is the Quantum Bit Error Rate (QBER), which quantifies errors in the sifted key arising from channel noise or potential eavesdropping. This paper presents a systematic review and analysis of QBER within the BB84 protocol, examining its calculation, statistical estimation methods, and role in detecting eavesdropping activity. Simulation results, corroborated by reported experimental observations, reveal a near-linear relationship between eavesdropping intensity and QBER, with values approaching 25% under full intercept-resend attacks. Four confidence interval estimation methods, Wald, Wilson, Clopper-Pearson, and Hoeffding's inequality, are compared for robust QBER analysis in finite-key scenarios. Protocol enhancements, including decoy-state methods, hybrid cryptographic models, and quantum-resistant authentication, are discussed as mechanisms to mitigate errors and strengthen resilience across fiber, free-space, underwater, and satellite QKD systems. Open challenges in distinguishing noise-induced errors from malicious eavesdropping, and the role of adaptive error correction and machine-learning-assisted QBER estimation in future quantum networks, are identified as key directions for further research.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2511.21253v1",
+  "title": "Finite-key security analysis of the decoy-state BB84 QKD with passive measurement",
+  "authors": [
+   "Akihiro Mizutani",
+   "Shun Kawakami",
+   "Go Kato"
+  ],
+  "published": "2025-11-26T10:37:36Z",
+  "updated": "2025-11-26T10:37:36Z",
+  "summary": "The decoy-state Bennett-Brassard 1984 (BB84) quantum key distribution (QKD) protocol is widely regarded as the de facto standard for practical implementations. On the receiver side, passive basis choice is attractive because it significantly reduces the need for random number generators and eliminates the need for optical modulators. Despite these advantages, a finite-key analytical security proof for the decoy-state BB84 protocol, where the basis is chosen passively with a biased probability, has been lacking. In this work, we present a simple analytical finite-key security proof for this setting, yielding a closed-form secret-key rate formula that can be directly evaluated using experimentally accessible parameters. Numerical simulations show that the key rates of passiveand active-measurement implementations are nearly identical, indicating that passive measurement does not compromise key-generation efficiency in practical QKD systems.",
+  "comment": "21 pages, 3 figures",
+  "journal_ref": "Quantum Science and Technology 11, 015010 (2025)",
+  "doi": "10.1088/2058-9565/ae20b9",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2608.29200v1",
+  "title": "Fully integrated continuous-variable quantum key distribution with composable security over 100 km",
+  "authors": [
+   "Yankai Xu",
+   "Xinhang Li",
+   "Tao Wang",
+   "Jisheng Dai",
+   "Xueqin Jiang",
+   "Yuyao Guo",
+   "Peng Huang",
+   "Linjie Zhou",
+   "Guihua Zeng"
+  ],
+  "published": "2026-08-29T11:22:23Z",
+  "updated": "2026-08-29T11:22:23Z",
+  "summary": "Quantum key distribution (QKD) guarantees information-theoretic security by the laws of physics, but deployment at scale requires compact, manufacturable photonic terminals. Continuous-variable QKD (CV-QKD) is well suited for this transition through telecom-compatible, room-temperature coherent detection. However, unifying full on-chip core terminal integration, room-temperature operation, high loss tolerance, and composable end-to-end security in long-distance QKD remains a key bottleneck. Here we report a fully integrated CV-QKD platform in which two hybrid III--V/Si$_3$N$_4$ integrated lasers, a silicon transmitter, and a silicon coherent receiver implement the core terminal functions, operating with a local local oscillator (LLO) over fibre links of 25--150 km. A Bayesian machine-learning algorithm maintains robust phase lock throughout the long records required for composable security, consistently outperforming the conventional unscented Kalman filter, while rate-matched multidimensional reconciliation approaches the Shannon limit. The system certifies a composable finite-size secret-key rate of 29.3 kbps at 100 km from a 140-billion-symbol block, with 12.9 kbps at 125 km under finite-size analysis and 9.17 kbps at 150 km under asymptotic analysis. By establishing the longest finite-size and asymptotic reaches and the highest secret-key rate per symbol reported for integrated CV-QKD, this work advances the development of practical chip-based quantum networks.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2606.31681v1",
+  "title": "Exploring Side-Channel Protections in Hardware Implementations of PQC ML-KEM Verification",
+  "authors": [
+   "Davis Ranney",
+   "Yashaswini I Makaram",
+   "A. Adam Ding",
+   "Yunsi Fei"
+  ],
+  "published": "2026-06-30T13:57:33Z",
+  "updated": "2026-06-30T13:57:33Z",
+  "summary": "As ML-KEM is adopted as a post-quantum cryptographic standard, resilience against physical side-channel attacks has become essential. Among the constituent steps, the decapsulation Fujisaki-Okamoto (FO) verification is particularly vulnerable to side-channel power and electromagnetic (EM) analysis. In this work, we focus on common FPGA-based implementations and examine their side-channel vulnerabilities, and compare them with those of microcontroller implementations. Three verification implementations, unprotected, hash-based (first-order), and higher-order masked, are evaluated for side-channel security on both a microcontroller and an FPGA. While FPGAs offer higher speed and parallelism, they often exhibit stronger side-channel leakage, especially in high bandwidth configurations. The higher-order masked designs still leak information about the underlying data due to hardware-level effects and data-dependent processing. Our experiments show that their parallelized processing on FPGAs introduces sufficient first-order leakage for full secret-key recovery. These results underscore the persistent challenge of securing PQC algorithms in performance-constrained and parallelized hardware environments.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR",
+   "cs.AR"
+  ]
+ },
+ {
+  "id": "2611.03788v1",
+  "title": "Optimised finite key for satellite up-link entangled quantum key distribution",
+  "authors": [
+   "Thomas Jaeken",
+   "Faris Redza",
+   "Stefan B\u00e4uml",
+   "Daniel K. L. Oi",
+   "Alessandro Fedrizzi",
+   "Jasminder S. Sidhu"
+  ],
+  "published": "2026-11-02T19:00:02Z",
+  "updated": "2026-11-02T19:00:02Z",
+  "summary": "Entanglement-based quantum key distribution from ground to satellite has been proposed as a scalable primitive for global quantum networks and will be demonstrated as part of the imminent QEYSSat mission. Both theoretical studies and experimental emulations have shown that a significant asymptotic key rate can be expected. In this work we investigate this scenario with a more rigorous security analysis taking into account the finite size effects that arise from short block lengths common in satellite transmission. Our findings suggest a slight alteration of the optimal source operation when informed by finite statistics as opposed to the asymptotic regime, notably that the pump power should be slightly lowered. We quantify the annual key rate based on a dynamically optimised source operation for the Heriot-Watt ground station and several satellite parameters. We find an improved annual key rate when accumulating all raw key material before extracting a secure key instead of doing so for each overpass. We ultimately show that QEYSSat will be able to generate a significant secure annual key with both strategies.",
+  "comment": "16 pages including supplementary material, with 10 figures and 2 tables. Comments welcome",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.10702v1",
+  "title": "Combining Error Verification and Privacy Amplification in Quantum Key Distribution",
+  "authors": [
+   "Devashish Tupkary",
+   "Zhiyao Wang",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2026-10-07T18:00:06Z",
+  "updated": "2026-10-07T18:00:06Z",
+  "summary": "Quantum Key Distribution (QKD) protocols typically involve two separate steps of error-verification and privacy amplification. Both steps involve the application of a hash function sampled from a suitable hash family to classical data. A potentially simpler alternative is to implement a single-step hashing procedure, announce and compare a fixed number of bits of its output for error-verification, and retain the remaining bits as the final output key. This reduces the complexity of classical postprocessing, the amount of classical communication, and the amount of randomness needed in the protocol. While this construction has appeared in the literature, a suitable mathematical justification is lacking. In this work, we show that the security of such protocols, under certain simple conditions, follows from a slightly modified notion of secrecy of the protocol without the final error-verification step. In particular, we show that for most entropy-based proofs, the combined protocol can be implemented with no change to the key rate, and a minor change to the security parameter.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2606.22962v1",
+  "title": "Adversarial Reinforcement Learning for Adaptive Eavesdropping in BB84 Quantum Key Distribution",
+  "authors": [
+   "Ramon Jose C. Bagunu"
+  ],
+  "published": "2026-06-22T07:43:04Z",
+  "updated": "2026-06-22T07:43:04Z",
+  "summary": "BB84 quantum key distribution derives its security from a physical guarantee that any eavesdropper disturbs the channel in a statistically detectable way. Prior work evaluates this by assuming Eve attacks at a fixed, analytically optimized rate. We examine what happens when Eve is modeled instead as a learning agent. Classical reinforcement learning is used, specifically tabular Q-Learning, SARSA, and Double Q-Learning, to adaptive BB84 eavesdropping. This formulates the attacker's decision as a Markov Decision Process where the agent observes Quantum Bit Error Rate (QBER) feedback and decides, qubit by qubit, whether to intercept or pass. Experiments span three channel noise levels ($\u03bc_{ch}\\in\\{1\\%,3\\%,5\\%\\}$) and are validated across five independent random seeds (45 training runs per condition, 10,000 episodes each). Against the best non-adaptive analytical baseline, Q-Learning reduces detection from $99.4\\%$ to $0.28\\%\\pm0.27\\%$ at $\u03bc_{ch}=1\\%$ while extracting approximately 10.5 correct bits per episode. This is a 355-fold reduction that is statistically significant ($p=0.020$, Mann-Whitney $U$ test). We also report the spontaneous emergence of an end-game burst, where agents independently learn to surge their attack rate at the final block. This exploit vanishes under randomized checkpoint intervals while stealth performance remains statistically indistinguishable. These results motivate the inclusion of adaptive adversary baselines in quantum cryptographic security evaluations.",
+  "comment": "8 pages, 8 figures, 3 tables",
+  "journal_ref": "Quantum Inf. Process. 25, 369 (2026)",
+  "doi": "10.1007/s11128-026-05390-z",
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2611.24255v1",
+  "title": "In-memory measurement-device-independent quantum key distribution",
+  "authors": [
+   "Nicolas Gauriot",
+   "Samuel Morrissey",
+   "Paul M. Burdekin",
+   "Ilse Maillette de Buy Wenniger",
+   "Sarah E. Thomas",
+   "Ian A. Walmsley",
+   "Robert I. Woodward",
+   "R. Mark Stevenson"
+  ],
+  "published": "2026-11-18T11:32:37Z",
+  "updated": "2026-11-18T11:32:37Z",
+  "summary": "Quantum memories offer to significantly extend the performance of quantum networks, but their complexity and limited performance at telecommunication wavelengths have so far hindered practical deployment. We propose a new memory-assisted measurement device independent quantum key distribution (MDI-QKD) protocol based on in-memory interference. Our approach leverages progress in atomic ensemble memories that enable the interference of a stationary matter qubit and a travelling photonic qubit inside a single quantum memory. We quantitatively evaluate the performance of this scheme against memoryless MDI-QKD and existing two-memory architectures, showing that it not only achieves superior secret key rates and surpasses the memoryless bound at substantially shorter distances, but also reduces hardware requirements by halving the number of memories and detectors. Our results further indicate that off resonant cascaded absorption (ORCA) memories are a particularly promising platform for implementing this protocol, and we outline a concrete design compatible with their capabilities. These findings demonstrate that in-memory interference provides a higher performance, and resource efficient route toward near term memory enhanced quantum secure communications.",
+  "comment": null,
+  "journal_ref": "Phys. Rev. A 114, 052430 (2026)",
+  "doi": "10.1103/wdz1-sbgg",
+  "categories": [
+   "quant-ph",
+   "physics.optics"
+  ]
+ },
+ {
+  "id": "2611.41529v1",
+  "title": "Machine-Checked Depth-Constrained Costs for Grover Attacks on AES and SHA-2",
+  "authors": [
+   "Konstantinos Karagiannis"
+  ],
+  "published": "2026-11-30T16:16:55Z",
+  "updated": "2026-11-30T16:16:55Z",
+  "summary": "Grover search against symmetric primitives is costed under a depth cap: NIST's MAXDEPTH forces an attacker to parallelise, and parallel Grover pays for depth in work. We give a machine-checked account of that accounting, built on DeepMind's Lean 4 formal-quantum-computation library. We add an ASAP circuit-depth and T-depth semantics, which the library lacks, and prove that disjoint parallel composition preserves both. Taking Zalka's parallel lower bound as the single cited hypothesis, we prove that parallelism never reduces total work, that a depth cap $D$ forces $m \\geq \\lceil (S\u03c4/D)^2 \\rceil$ parallel instances for a search of $S$ iterations of depth $\u03c4$, and that gate cost and depth-times-width cost are at least their unconstrained values times $S\u03c4/D$. It follows that any constant-factor reduction in the iteration count is worth up to its square under a depth cap. Applied to recent AI-discovered parallel-search protocols, this accounting shows no gain for single-target key search, where they match the prior baseline, and at most 0.57 bits under a depth cap for their best multi-target find-any constant, 1.22x. We instantiate these bounds for AES-128 and SHA-256 with literature parameters. On the gate side we verify the Boyar-Peralta AES S-box, parsed mechanically from the published listing, against the FIPS-197 table on all 256 inputs, embed it reversibly into the library's circuit type, and derive the S-box T-count of AES-128, -192 and -256 from the FIPS-197 key schedule; this is the forward S-box layer only, not a full Grover oracle. All proofs are in Lean 4 with no sorry and are checked to depend only on standard axioms.",
+  "comment": "15 pages, 4 tables. Lean 4 artifact (proofs, S-box generator, check script) in the ancillary files",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR",
+   "cs.LO"
+  ]
+ },
+ {
+  "id": "2611.17970v2",
+  "title": "Digital Coherent Twin-Field Quantum Key Distribution with Gaussian-Modulated Coherent States",
+  "authors": [
+   "Makoto Ishihara",
+   "Kazufumi Tanji",
+   "Wojciech Roga",
+   "Jonas S. Neergaard-Nielsen",
+   "Ulrik L. Andersen",
+   "Masahiro Takeoka"
+  ],
+  "published": "2026-11-13T09:56:52Z",
+  "updated": "2026-11-26T00:34:03Z",
+  "summary": "Quantum key distribution (QKD) enables information-theoretically secure key sharing between two distant parties. Twin-field QKD (TF-QKD) can achieve long-distance secure communication thanks to single-photon interference. However, it requires active compensation for experimental imperfections such as phase, polarization, and frequency fluctuations with expensive devices and this makes its experimental implementation challenging. Here, we propose a long-distance continuous-variable QKD (CV-QKD) protocol which is inspired by TF-QKD. Our protocol can remove these requirements by using Gaussian-modulated coherent states and digital signal processing which is widely used in recent digital coherent optical communication and experimental implementations of CV-QKD. For security analysis, we use a numerical optimization approach with a photon-number cutoff assumption. We propose a new set of constraints for numerical optimization which can efficiently constrain a highly non-Gaussian quantum state shared by two legitimate parties in our protocol. We show that the key rate of our protocol exceeds the key rate of a direct-transmission CV-QKD protocol at long distances and it can overcome the repeaterless bound.",
+  "comment": "14 pages, 7 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.37839v2",
+  "title": "Shor's algorithm compiled on cat qubits: 22 593 qubits for RSA-2048 in 3.14 days",
+  "authors": [
+   "Axel Pappalardo",
+   "Dahmun Goudarzi",
+   "Victor Hertz",
+   "Hugo Jacinto",
+   "Larissa Kroell",
+   "Andr\u00e9 Schrottenloher",
+   "Peter Shanahan",
+   "\u00c9lie Gouzien",
+   "R\u00e9mi de la Vieuville",
+   "Vivien Londe"
+  ],
+  "published": "2026-10-27T18:52:22Z",
+  "updated": "2026-11-19T16:23:32Z",
+  "summary": "We present an end-to-end resource estimation of Shor's algorithm on superconducting cat qubits, from its mathematical description to the allocation and scheduling of physical qubits on a chip layout. We review modern versions of Shor's algorithm for RSA, ECDLP and FFDLP, and make their logical circuits and trade-offs explicit. We compile the dominant subroutines down to physical-qubit operations on two architectures: one based on repetition cat codes and one on LDPC cat codes. We design a parity-Cnot gate for cat qubits, extend a multi-target Cnot gate to the LDPC-cat architecture, and adapt an active injection procedure to cat qubits. Building on these primitives, we adapt to cat qubits the adder from Gidney's 2025 resource estimate for factoring RSA-2048. We combine our adder compilation and a coarser estimate for the phaseup with the factory designs and lookup compilation from the FeMoco resource estimation of Kroell et al. Together, these lead to chip layouts and schedules for factoring RSA-2048. Assuming a 1$\u03bc$s error-correction cycle time, a 10$\u03bc$s reaction time, circuit-level phase-flip noise with probability $p_Z = 5 \\times 10^{-4}$ and no bit-flips, factoring RSA-2048, the configuration we compile in full, requires about 23 000 cat qubits and 3.14 days. Reusing the compiled operations, solving ECDLP on secp256k1 requires at most 30 000 cat qubits and 1 hour, and FFDLP-512, which we propose as an intermediate benchmark, about 6 700 cat qubits and 21 minutes. Trading space for time, RSA-2048 runs in 1.25 hours on about 611 000 cat qubits. The no-bit-flip requirement (a bit-flip time of about 100 years) can be relaxed to a bit-flip time of about one hour by adding a concatenation layer with a distance-3 bit-flip code, in which case RSA-2048 needs about 45 000 cat qubits.",
+  "comment": "128 pages, 56 figures, 40 Tables",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2611.28945v1",
+  "title": "Q-TRACE: Physics-based zero-day attack detection for decoy-state quantum key distribution",
+  "authors": [
+   "Sumit Tapas Chongder"
+  ],
+  "published": "2026-11-21T17:28:17Z",
+  "updated": "2026-11-21T17:28:17Z",
+  "summary": "Practical quantum key distribution (QKD) is secure only while its devices match the assumptions of the security proof, and implementation attacks exploit mismatches while keeping the quantum bit error rate (QBER) low. We formulate attack detection in decoy-state BB84 as a sequential test against the honest-device manifold, the set of receiver statistics an attack-free link can produce under arbitrary channel loss. The resulting monitor, Q-TRACE (Quantum Telemetry Residuals Against Calibrated Expectations), calibrates a physical model of each link on commissioning data, profiles out the transmittance, and combines omnibus residual, physics score and setting-allocation tests with drift-robust references; no attack data are used. The formulation also yields a detectability exponent D* that lower-bounds the delay of any telemetry monitor and vanishes for a Trojan-horse probe with filtered back-reflection. On a count-level twin with model mismatch, over five held-out seeds and at a per-window false-alarm rate of 10^-3, Q-TRACE detects 63.6% of links under known attacks, 28.0% under unseen attack families and 65.3% under composite attacks, versus at most 51.2%, 6.7% and 42.3% for industry monitors, unsupervised and quantum-kernel detectors and a supervised classifier. Its delay attains the bound for strongly detectable attacks. On 33 parallel BB84 links of the IBM Heron processor ibm_marrakesh with physically executed entangling and amplitude-damping eavesdroppers, the measured information-disturbance relations agree with theory; a commissioning reference acquired under different operating conditions triggers alarms in every monitor tested, while a condition-matched reference detects a probe with 0.3% ideal QBER increase on 14 of 14 link-epochs with no false alarm on 66 honest ones.",
+  "comment": "33 pages, 11 figures, 14 tables. Code, raw hardware data and all results are available at https://github.com/Sumitchongder/Q-TRACE",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2612.24964v1",
+  "title": "Tight Analytical Bounds for Decoy-State Quantum Key Distribution",
+  "authors": [
+   "Vaisakh Mannalath",
+   "V\u00edctor Zapatero",
+   "Xoel Sixto",
+   "Marcos Curty"
+  ],
+  "published": "2026-12-15T17:41:01Z",
+  "updated": "2026-12-15T17:41:01Z",
+  "summary": "In standard analyses, the secret key rate of decoy-state BB84 quantum key distribution is limited by how tightly one can upper bound the phase-error rate of the single-photon signals. Such a bound depends on single-photon counts that are only known to lie within decoy-state confidence intervals. Here, we prove that one end of each confidence interval is enough, delivering a bound that is optimal up to a single phase error. In addition, by exploiting previously unused constraints, we obtain tight analytical bounds for these interval ends. For typical satellite links, our analysis reduces the minimum block size for positive key generation by more than half and increases the key rate more than $2.5$-fold at a representative block size, compared with the standard analysis at the same security level.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2611.16372v2",
+  "title": "Co-Adaptive Learning Dynamics of Eavesdropping and Detection in BB84 Quantum Key Distribution",
+  "authors": [
+   "Ramon Jose C. Bagunu"
+  ],
+  "published": "2026-11-12T06:38:23Z",
+  "updated": "2026-12-20T05:31:13Z",
+  "summary": "We study the learning dynamics of a co-adaptive eavesdropper and detector in BB84 quantum key distribution, and show that the interaction does not converge. In prior work we showed that a reinforcement-learning eavesdropper can intercept BB84 while holding the quantum bit error rate below the abort threshold and keeping a usable distillable key. Here we ask whether an equally adaptive learning detector can close this stealth window. We cast the interaction as an alternating best-response game between a tabular eavesdropper and a tabular threshold-adapting detector, and we measure exploitability, the detection rate and distillable key fraction achieved by a fresh attacker best-responding to the final detector. Across three learning rules (Q-Learning, SARSA, Double Q-Learning), three channel-noise levels, and a uniform false-alarm discipline, the dynamics do not settle out to twenty rounds. The exploitability does not approach a fixed point, and its round-to-round swings do not decay. Two controls, one retraining the attacker against a frozen defender and one retraining the defender against a frozen attacker, show that the swings on each side match the variance of the best-response procedure itself. The dynamics fluctuate at the scale of best-response variance rather than converging, with neither player settling to a fixed response. The behavior is noise-dependent, and the stealth window stays open at the low noise where practical QKD operates. As a candidate cause we examine a last-mover information asymmetry, supported by significant anti persistence at intermediate noise and consistent with best-response noise at low noise. The results suggest that a learned detector cannot be certified from any single round, and that closing the window calls for breaking the information structure rather than out-adapting the attacker.",
+  "comment": "5 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2403.00192v1",
+  "title": "Block-MDS QC-LDPC Codes for Information Reconciliation in Key Distribution",
+  "authors": [
+   "Lev Tauz",
+   "Debarnab Mitra",
+   "Jayanth Shreekumar",
+   "Murat Can Sarihan",
+   "Chee Wei Wong",
+   "Lara Dolecek"
+  ],
+  "published": "2024-02-29T23:45:55Z",
+  "updated": "2024-02-29T23:45:55Z",
+  "summary": "Quantum key distribution (QKD) is a popular protocol that provides information theoretically secure keys to multiple parties. Two important post-processing steps of QKD are 1) the information reconciliation (IR) step, where parties reconcile mismatches in generated keys through classical communication, and 2) the privacy amplification (PA) step, where parties distill their common key into a new secure key that the adversary has little to no information about. In general, these two steps have been abstracted as two distinct problems. In this work, we consider a new technique of performing the IR and PA steps jointly through sampling that relaxes the requirement on the IR step, allowing for more success in key creation. We provide a novel LDPC code construction known as Block-MDS QC-LDPC codes that can utilize the relaxed requirement by creating LDPC codes with pre-defined sub-matrices of full-rank. We demonstrate through simulations that our technique of sampling can provide notable gains in successfully creating secret keys.",
+  "comment": "7 pages, 1 figure, submitted to the International Symposium on Information Theory (ISIT) 2024",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2602.11846v1",
+  "title": "Universal Sequential Changepoint Detection of Quantum Observables via Classical Shadows",
+  "authors": [
+   "Matteo Zecchin",
+   "Osvaldo Simeone",
+   "Aaditya Ramdas"
+  ],
+  "published": "2026-02-12T11:38:40Z",
+  "updated": "2026-02-12T11:38:40Z",
+  "summary": "We study sequential quantum changepoint detection in settings where the pre- and post-change regimes are specified through constraints on the expectation values of a finite set of observables. We consider an architecture with separate measurement and detection modules, and assume that the observables relevant to the detector are unknown to the measurement device. For this scenario, we introduce shadow-based sequential changepoint e-detection (eSCD), a novel protocol that combines a universal measurement strategy based on classical shadows with a nonparametric sequential test built on e-detectors. Classical shadows provide universality with respect to the detector's choice of observables, while the e-detector framework enables explicit control of the average run length (ARL) to false alarm. Under an ARL constraint, we establish finite-sample guarantees on the worst-case expected detection delay of eSCD. Numerical experiments validate the theory and demonstrate that eSCD achieves performance competitive with observable-specific measurement strategies, while retaining full measurement universality.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2510.10436v2",
+  "title": "Post-Quantum Cryptography and Quantum-Safe Security: A Comprehensive Survey",
+  "authors": [
+   "Gaurab Chhetri",
+   "Shriyank Somvanshi",
+   "Pavan Hebli",
+   "Shamyo Brotee",
+   "Subasish Das"
+  ],
+  "published": "2025-10-12T04:00:01Z",
+  "updated": "2026-06-05T16:08:43Z",
+  "summary": "Post-quantum cryptography (PQC) is moving from evaluation to deployment as NIST finalizes standards for ML-KEM, ML-DSA, and SLH-DSA. This survey maps the space from foundations to practice. We first develop a taxonomy across lattice-, code-, hash-, multivariate-, isogeny-, and MPC-in-the-Head families, summarizing security assumptions, cryptanalysis, and standardization status. We then compare performance and communication costs using representative, implementation-grounded measurements, and review hardware acceleration (AVX2, FPGA/ASIC) and implementation security with a focus on side-channel resistance. Building upward, we examine protocol integration (TLS, DNSSEC), PKI and certificate hygiene, and deployment in constrained and high-assurance environments (IoT, cloud, finance, blockchain). We also discuss complementarity with quantum technologies (QKD, QRNGs) and the limits of near-term quantum computing. Throughout, we emphasize crypto-agility, hybrid migration, and evidence-based guidance for operators. We conclude with open problems spanning parameter agility, leakage-resilient implementations, and domain-specific rollout playbooks. This survey aims to be a practical reference for researchers and practitioners planning quantum-safe systems, bridging standards, engineering, and operations.",
+  "comment": "Preprint under active peer review for ACM Computing Surveys",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2505.15917v1",
+  "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+  "authors": [
+   "Craig Gidney"
+  ],
+  "published": "2025-05-21T18:11:44Z",
+  "updated": "2025-05-21T18:11:44Z",
+  "summary": "Planning the transition to quantum-safe cryptosystems requires understanding the cost of quantum attacks on vulnerable cryptosystems. In Gidney+Eker\u00e5 2019, I co-published an estimate stating that 2048 bit RSA integers could be factored in eight hours by a quantum computer with 20 million noisy qubits. In this paper, I substantially reduce the number of qubits required. I estimate that a 2048 bit RSA integer could be factored in less than a week by a quantum computer with less than a million noisy qubits. I make the same assumptions as in 2019: a square grid of qubits with nearest neighbor connections, a uniform gate error rate of $0.1\\%$, a surface code cycle time of 1 microsecond, and a control system reaction time of $10$ microseconds. The qubit count reduction comes mainly from using approximate residue arithmetic (Chevignard+Fouque+Schrottenloher 2024), from storing idle logical qubits with yoked surface codes (Gidney+Newman+Brooks+Jones 2023), and from allocating less space to magic state distillation by using magic state cultivation (Gidney+Shutty+Jones 2024). The longer runtime is mainly due to performing more Toffoli gates and using fewer magic state factories compared to Gidney+Eker\u00e5 2019. That said, I reduce the Toffoli count by over 100x compared to Chevignard+Fouque+Schrottenloher 2024.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2408.17349v4",
+  "title": "Phase error rate estimation in QKD with imperfect detectors",
+  "authors": [
+   "Devashish Tupkary",
+   "Shlok Nahar",
+   "Pulkit Sinha",
+   "Norbert L\u00fctkenhaus"
+  ],
+  "published": "2024-08-30T15:23:21Z",
+  "updated": "2025-12-03T13:08:36Z",
+  "summary": "We present a finite-size security proof of the decoy-state BB84 QKD protocol against coherent attacks, using entropic uncertainty relations, for imperfect detectors. We apply this result to the case of detectors with imperfectly characterized basis-efficiency mismatch. Our proof works by obtaining a suitable bound on the phase error rate, without requiring any new modifications to the protocol steps or hardware. It is applicable to imperfectly characterized detectors, and only requires the maximum relative difference in detection efficiencies and dark count rates of the detectors to be characterized. Moreover, our proof allows Eve to choose detector efficiencies and dark count rates in their allowed ranges in each round, thereby addressing an important problem of detector side channels. We prove security in the variable-length framework, where users are allowed to adaptively determine the length of key to be produced, and number of bits to be used for error-correction, based on observations made during the protocol. We quantitatively demonstrate the effect of basis-efficiency mismatch by applying our results to the decoy-state BB84 protocol.",
+  "comment": "Accepted in Quantum. Fixed typos, minor restructuring of manuscript (moved discussion of related work to introduction), added a few relevant citations",
+  "journal_ref": "Quantum 9, 1937 (2025)",
+  "doi": "10.22331/q-2025-12-11-1937",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2510.26320v1",
+  "title": "Twin-Field Quantum Key Distribution: Protocols, Security, and Open Problems",
+  "authors": [
+   "Syed M. Arslan",
+   "Syed Shahmir",
+   "Noureldin Mohammad",
+   "Saif Al-Kuwari",
+   "Muataz Alhussein"
+  ],
+  "published": "2025-10-30T10:14:09Z",
+  "updated": "2025-10-30T10:14:09Z",
+  "summary": "Twin-Field Quantum Key Distribution (TF-QKD) has emerged as a potential protocol for long distance secure communication, overcoming the rate-distance limitations of conventional quantum key distribution without requiring trusted repeaters. By having two parties transmit phase encoded weak coherent pulses (WCP) to an untrusted central node, the TF-QKD exploits single-photon interference to achieve secret key rates scaling as square-root of channel length, enabling quantum-secured communication over unprecedented distances. This survey provides a comprehensive survey of TF-QKD, covering the original protocol, its fundamental principles, and key-rate derivation. We discuss major TF-QKD variants, including Phase-Matching QKD and Sending-or-Not-Sending QKD, with various improved versions. We compare their performance, implementation trade-offs, protocol-specific vulnerabilities, and countermeasures. The survey summarizes security proofs ranging from asymptotic decoy-state analyses to finite-key composable frameworks, experimental milestones, technological enablers, and practical deployment challenges. Finally, we outline open problems in the field and present a roadmap for integrating TF-QKD into scalable quantum networks, underscoring its central role in the future quantum internet.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2406.10198v3",
+  "title": "Finite-size analysis of prepare-and-measure and decoy-state QKD via entropy accumulation",
+  "authors": [
+   "Lars Kamin",
+   "Amir Arqand",
+   "Ian George",
+   "Norbert L\u00fctkenhaus",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2024-06-14T17:31:45Z",
+  "updated": "2025-09-15T20:29:14Z",
+  "summary": "An important goal in quantum key distribution (QKD) is the task of providing a finite-size security proof without the assumption of collective attacks. For prepare-and-measure QKD, one approach for obtaining such proofs is the generalized entropy accumulation theorem (GEAT), but thus far it has only been applied to study a small selection of protocols. In this work, we present techniques for applying the GEAT in finite-size analysis of generic prepare-and-measure protocols, with a focus on decoy-state protocols. In particular, we present an improved approach for computing entropy bounds for decoy-state protocols, which has the dual benefits of providing tighter bounds than previous approaches (even asymptotically) and being compatible with methods for computing min-tradeoff functions in the GEAT. Furthermore, we develop methods to incorporate some improvements to the finite-size terms in the GEAT, and implement techniques to automatically optimize the min-tradeoff function. Our approach also addresses some numerical stability challenges specific to prepare-and-measure protocols, which were not addressed in previous works.",
+  "comment": "Final PRX Quantum version which added more comparisons with entropic uncertainty relations. The code used to prepare the results in this paper is available at https://openqkdsecurity.wordpress.com/repositories-for-publications/",
+  "journal_ref": null,
+  "doi": "10.1103/PRXQuantum.6.020342",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2604.21791v1",
+  "title": "Rigorous Security Proofs for Practical Quantum Key Distribution",
+  "authors": [
+   "Devashish Tupkary"
+  ],
+  "published": "2026-04-23T15:48:02Z",
+  "updated": "2026-04-23T15:48:02Z",
+  "summary": "This thesis is concerned with rigorous security analyses of practical Quantum Key Distribution (QKD) protocols, using a variety of modern proof techniques. The main results are as follows. First, we establish a security proof for variable-length QKD protocols against IID collective attacks, and extend this result to coherent attacks using the postselection technique. In doing so, we resolve a long-standing flaw in the application of the postselection technique to QKD, thereby placing it on a rigorous mathematical footing. Second, we develop a method to bound phase error rates in entropic uncertainty relation-based and phase error rate-based proofs, using only the observed statistics of the protocol, even when detectors are imperfect and only approximately characterized. This removes a key assumption of identical detector behaviour and enables these techniques to be applied in realistic settings. Third, we present a very general security analysis based on the marginal-constrained entropy accumulation theorem. The resulting framework can be readily adapted to practical imperfections and side channels, and is suitable for certification efforts. Finally, we show that the security of QKD protocols under realistic authentication assumptions can be reduced to the standard idealized setting, where authentication is assumed to behave honestly, with only minor protocol modifications. A distinctive feature of this thesis is its unified presentation of several major QKD security proof frameworks using consistent protocol descriptions and notation. Consequently, this thesis is intended not only as a collection of new technical results, but also as a useful reference for understanding rigorous security analysis in quantum key distribution.",
+  "comment": "PhD thesis. Based on arXiv:2601.18035, arXiv:2601.17960, arXiv:2408.17349, arXiv:2403.11851, arXiv:2311.01600",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2604.03903v1",
+  "title": "Improving ML Attacks on LWE with Data Repetition and Stepwise Regression",
+  "authors": [
+   "Alberto Alfarano",
+   "Eshika Saxena",
+   "Emily Wenger",
+   "Fran\u00e7ois Charton",
+   "Kristin Lauter"
+  ],
+  "published": "2026-04-05T00:15:04Z",
+  "updated": "2026-04-05T00:15:04Z",
+  "summary": "The Learning with Errors (LWE) problem is a hard math problem in lattice-based cryptography. In the simplest case of binary secrets, it is the subset sum problem, with error. Effective ML attacks on LWE were demonstrated in the case of binary, ternary, and small secrets, succeeding on fairly sparse secrets. The ML attacks recover secrets with up to 3 active bits in the \"cruel region\" (Nolte et al., 2024) on samples pre-processed with BKZ. We show that using larger training sets and repeated examples enables recovery of denser secrets. Empirically, we observe a power-law relationship between model-based attempts to recover the secrets, dataset size, and repeated examples. We introduce a stepwise regression technique to recover the \"cool bits\" of the secret.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2603.28627v1",
+  "title": "Shor's algorithm is possible with as few as 10,000 reconfigurable atomic qubits",
+  "authors": [
+   "Madelyn Cain",
+   "Qian Xu",
+   "Robbie King",
+   "Lewis R. B. Picard",
+   "Harry Levine",
+   "Manuel Endres",
+   "John Preskill",
+   "Hsin-Yuan Huang",
+   "Dolev Bluvstein"
+  ],
+  "published": "2026-03-30T16:10:08Z",
+  "updated": "2026-03-30T16:10:08Z",
+  "summary": "Quantum computers have the potential to perform computational tasks beyond the reach of classical machines. A prominent example is Shor's algorithm for integer factorization and discrete logarithms, which is of both fundamental importance and practical relevance to cryptography. However, due to the high overhead of quantum error correction, optimized resource estimates for cryptographically relevant instances of Shor's algorithm require millions of physical qubits. Here, by leveraging advances in high-rate quantum error-correcting codes, efficient logical instruction sets, and circuit design, we show that Shor's algorithm can be executed at cryptographically relevant scales with as few as 10,000 reconfigurable atomic qubits. Increasing the number of physical qubits improves time efficiency by enabling greater parallelism; under plausible assumptions, the runtime for discrete logarithms on the P-256 elliptic curve could be just a few days for a system with 26,000 physical qubits, while the runtime for factoring RSA-2048 integers is one to two orders of magnitude longer. Recent neutral-atom experiments have demonstrated universal fault-tolerant operations below the error-correction threshold, computation on arrays of hundreds of qubits, and trapping arrays with more than 6,000 highly coherent qubits. Although substantial engineering challenges remain, our theoretical analysis indicates that an appropriately designed neutral-atom architecture could support quantum computation at cryptographically relevant scales. More broadly, these results highlight the capability of neutral atoms for fault-tolerant quantum computing with wide-ranging scientific and technological applications.",
+  "comment": "7+15 pages, 3+4 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2405.05912v5",
+  "title": "Generalized R\u00e9nyi entropy accumulation theorem and generalized quantum probability estimation",
+  "authors": [
+   "Amir Arqand",
+   "Thomas A. Hahn",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2024-05-09T17:11:00Z",
+  "updated": "2025-12-18T21:44:37Z",
+  "summary": "The entropy accumulation theorem, and its subsequent generalized version, is a powerful tool in the security analysis of many device-dependent and device-independent cryptography protocols. However, it has the drawback that the finite-size bounds it yields are not necessarily optimal, and furthermore it relies on the construction of an affine min-tradeoff function, which can often be challenging to construct optimally in practice. In this work, we address both of these challenges simultaneously by deriving a new entropy accumulation bound. Our bound yields significantly better finite-size performance, and can be computed as an intuitively interpretable convex optimization, without any specification of affine min-tradeoff functions. Furthermore, it can be applied directly at the level of R\u00e9nyi entropies if desired, yielding fully-R\u00e9nyi security proofs. Our proof techniques are based on elaborating on a connection between entropy accumulation and the frameworks of quantum probability estimation or $f$-weighted R\u00e9nyi entropies, and in the process we obtain some new results with respect to those frameworks as well. In particular, those findings imply that our bounds apply to prepare-and-measure protocols without the virtual tomography procedures or repetition-rate restrictions previously required for entropy accumulation.",
+  "comment": "Close to published version, with more explanations below Theorem 4.1. Changelog: significant restructuring; some lemmas renumbered/added; statements improved/simplified; removed parts superceded by arXiv:2502.01611 & arXiv:2502.02563; renamed QES-entropies to align with prior work; addressed error regarding rate-bounding channels in [v3]-[v4] by defining a \"convex range\"; fixed Sec. 5.2.1 typos",
+  "journal_ref": null,
+  "doi": "10.1103/pgrn-mz9j",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2608.04047v1",
+  "title": "Beyond the QBER Threshold: A Temporal QBER Based Machine Learning Framework for Multi Attack Detection in BB84 QKD",
+  "authors": [
+   "Isha",
+   "Deepak Singh",
+   "Devesh Kumar",
+   "S. K Pal",
+   "Praful Hambarde",
+   "Amit Shukla"
+  ],
+  "published": "2026-08-04T08:04:16Z",
+  "updated": "2026-08-04T08:04:16Z",
+  "summary": "Conventional BB84 Quantum Key Distribution (QKD) systems rely on a fixed 11% Quantum Bit Error Rate (QBER) threshold to detect eavesdropping. However, stealthy attacks can remain below this threshold while still compromising channel security. This paper proposes a temporal QBER based machine learning framework for detecting and classifying eavesdropping attacks in BB84 QKD systems. Rather than relying on average session level QBER, the framework extracts 63 physics-informed temporal features capturing burst behavior, temporal instability, basis dependent asymmetry, and QBER loss interactions. Random Forest, XGBoost, and Support Vector Machine with a Radial Basis Function kernel (SVM-RBF) classifiers are evaluated on seven eavesdropping attacks and a normal channel scenario under noisy and lossy conditions. Averaged over ten independent runs, XGBoost achieves the best performance with 88.01% (0.47%) accuracy and a macro F1 score of 0.8803, while SVM-RBF performs comparably, confirming the robustness of the proposed features. Evaluated as a binary attack-versus-normal detector for comparison with conventional monitoring, a fixed 11% QBER threshold achieves only 25.82% accuracy with a False Negative Rate (FNR) of 0.8477, whereas the proposed framework reduces the FNR to 0.0198, substantially improving detection of stealthy attacks that evade threshold-based monitoring. SHapley Additive exPlanations based (SHAP) explainability shows that physics-informed temporal and channel derived features are highly discriminative for identifying eavesdropping strategies. These results demonstrate that temporal QBER driven machine learning provides an accurate, explainable, and practical framework for multi attack security monitoring in BB84 QKD systems.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR",
+   "cs.AI",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2511.11292v2",
+  "title": "KEM-IND-CCA-Preserving Compilation of Jasmin's ML-KEM",
+  "authors": [
+   "Santiago Arranz-Olmos",
+   "Gilles Barthe",
+   "Lionel Blatter",
+   "Benjamin Gr\u00e9goire",
+   "Vincent Laporte",
+   "Paolo Torrini"
+  ],
+  "published": "2025-11-14T13:26:36Z",
+  "updated": "2026-08-16T19:57:13Z",
+  "summary": "High-assurance cryptography provides strong guarantees that source implementations are functionally correct and provably secure. In this paper, we demonstrate that the Jasmin compiler preserves functional correctness and KEM-IND-CCA security (which were established in prior work) of a highly optimized Jasmin implementation of ML-KEM used in the popular messenger Signal. Our proof of preservation is fully mechanized in the Rocq prover and is based on three general contributions: (1) A general framework for modeling game-based security and for reasoning about preservation of game-based security under compilation. (2) A new, interaction-trees-based semantics of Jasmin and assembly programs. Our new semantics supports features required by ML-KEM, such as probabilistic computations and rejection sampling routines. (3) A new relational Hoare logic for interaction trees, which we use to prove correctness of the JASMIN compiler under our new semantics.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.PL",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2608.09674v1",
+  "title": "Phase-error estimation for quantum key distribution with leaky receivers",
+  "authors": [
+   "\u00c1lvaro Navarrete",
+   "Margarida Pereira",
+   "Guillermo Curr\u00e1s-Lorenzo",
+   "Akihiro Mizutani",
+   "Marcos Curty",
+   "Kiyoshi Tamaki"
+  ],
+  "published": "2026-08-10T14:49:28Z",
+  "updated": "2026-08-10T14:49:28Z",
+  "summary": "Practical quantum key distribution (QKD) receivers may leak information about their measurement outcomes and settings to the channel (e.g., through detector backflashes or back-reflected Trojan-horse light) that could compromise the protocol's security. Here we present a simple finite-key security proof based on phase-error estimation for prepare-and-measure QKD in the presence of either a priori information leakage about the basis choices and/or a posteriori information leakage about the measurement outcomes. The proof requires only a bound on the distinguishability of the side-channel states. Furthermore, the analysis is modular and compatible with existing security proofs that address detector and source imperfections, making it applicable to a wide range of practical QKD implementations.",
+  "comment": "12 pages, 2 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2607.17465v2",
+  "title": "The finite key effect of side-channel-secure quantum key distribution beyond post-selection technique",
+  "authors": [
+   "Cong Jiang",
+   "Zong-Wen Yu",
+   "Xiang-Bin Wang"
+  ],
+  "published": "2026-07-20T01:31:35Z",
+  "updated": "2026-09-29T03:35:33Z",
+  "summary": "By applying the framework of entropic uncertainty relation (EUR) and the Quantum Leftover Hash Lemma (QLHL), we introduce a security-proof method for variable-length side-channel-secure (SCS) quantum key distribution (QKD) against coherent attacks. This method reframes composable security as a statistical fluctuation problem of phase errors, enabling direct proofs against coherent attacks through observables and virtual observables. It yields tight key rates for the SCS protocol and reduces pulse requirements by over two orders of magnitude compared to prior works that employ the post-selection technique. {Utilizing the characteristic of the SCS protocol that it has no untagged-bit bit-flip errors, we prove that the secure key length for the SCS protocol can be determined after Cascade error correction, using its actual parity disclosures. We also explain how the same argument extends to protocols with compatible bit-error-pattern and phase-error measurements.} We further identify sufficient conditions under which the final key length may be determined after error correction in a broader class of QKD protocols. Under the framework of EUR and QLHL, we clarify the applicability of several commonly used concentration bounds to variable-length QKD and the appropriate manner of their implementation. This work enhances the practical value of the SCS protocol and clarifies the security justification of key-rate formulas used in practical variable-length QKD implementations.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2608.01248v1",
+  "title": "Quantum sequential parameter testing",
+  "authors": [
+   "Simon Morelli",
+   "Ricard Ravell Rodr\u00edguez",
+   "John Calsamiglia",
+   "Ram\u00f3n Mu\u00f1oz-Tapia",
+   "Gael Sent\u00eds",
+   "Michalis Skotiniotis"
+  ],
+  "published": "2026-08-02T14:01:08Z",
+  "updated": "2026-08-02T14:01:08Z",
+  "summary": "Sequential strategies in hypothesis testing use a variable number of measurement rounds, allowing a decision to be made as soon as the observed data provide a prescribed level of error tolerance. Although sequential testing is well established for a discrete set of hypotheses, extending this framework to a continuous parameter space poses additional challenges and has remained largely unexplored. In this article, we introduce sequential \\textit{parameter testing}, a framework for determining an unknown parameter up to a prescribed tolerance by ruling out sufficiently distant competing values with a target error tolerance. We clarify its operational distinction from conventional parameter estimation and develop sequential tests for continuous families of hypotheses, introducing the \\textit{twin-peaks test} as a natural and computationally efficient analog of sequential likelihood-ratio testing. We apply the framework to two paradigmatic quantum tasks: testing the phase and the purity of a qubit. For phase testing, we show numerically that adaptive projective measurements achieve the same average sample cost as collective covariant measurements with a fixed number of copies. For purity testing, local measurements are optimal, and sequential parameter testing yields significant average sample savings over fixed sample-size protocols. Our results establish parameter testing as an operationally meaningful framework for resource-efficient certification tasks involving continuous parameters.",
+  "comment": "17+14 pages, 11 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.39360v1",
+  "title": "Composable Device-Independent Quantum Digital Signatures",
+  "authors": [
+   "Jing-Wei Bian",
+   "Bing-Hong Li",
+   "Xu-Yang Lu",
+   "Shi-Gen Li",
+   "Hua-Lei Yin",
+   "Zeng-Bing Chen"
+  ],
+  "published": "2026-10-29T04:52:44Z",
+  "updated": "2026-10-29T04:52:44Z",
+  "summary": "Extending device-independent (DI) quantum cryptography to composably support all fundamental information security objectives is crucial for secure quantum networks. Achieving this goal requires composable quantum digital signatures (QDSs), which support integrity, authenticity, and nonrepudiation when integrated into quantum networks. Yet existing QDS protocols generally rely on assumptions about the underlying quantum devices, while their security analyses remain largely restricted to stand-alone settings, leaving related-key attacks on the underlying linear feedback shift register (LFSR)-based Toeplitz authentication unaddressed. Here, we establish the first composable security framework for QDS within constructive cryptography, and realize the corresponding ideal QDS resource by developing a DI-QDS protocol employing one-time universal hashing and multi-channel multiplexing. We further derive a related-key security bound for the underlying LFSR-based Toeplitz authentication, thereby establishing unforgeability while extending the forgery boundary considered in previous QDS security analyses. We also demonstrate the practical feasibility of our DI-QDS protocol under realistic quantum network conditions in the finite-size regime, with numerical simulations showing that it enables efficient signing of multibit documents over metropolitan-scale distances. Our results establish QDS as a composable cryptographic primitive and extend DI quantum cryptography to support the full range of information security objectives with composable security guarantees in future quantum networks.",
+  "comment": "43 pages, 10 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2611.23116v1",
+  "title": "Optimal Min-Entropy Estimation with High Probability",
+  "authors": [
+   "Qisheng Wang"
+  ],
+  "published": "2026-11-17T17:35:19Z",
+  "updated": "2026-11-17T17:35:19Z",
+  "summary": "Min-entropy plays a fundamental role in assessing the unpredictability of randomness sources. In particular, NIST SP 800-90B specifies min-entropy estimation as a key procedure for entropy sources used in cryptographic random bit generators, illustrating the practical importance of reliable min-entropy estimation. In this paper, we settle the sample complexity of min-entropy estimation with high probability in both the classical and quantum cases. Specifically, for min-entropy estimation with additive error $\\varepsilon$ and probability at least $1-\u03b4$, the sample complexity is $\u0398(d\\log(d/\u03b4)/\\varepsilon^2)$ for classical distributions on $d$ symbols and $\u0398((d^2+d\\log(1/\u03b4))/\\varepsilon^2)$ for quantum states on a $d$-dimensional Hilbert space. Our results admit short and simple proofs.",
+  "comment": "9 pages",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.IT",
+   "math.ST",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2502.02563v5",
+  "title": "Marginal-constrained entropy accumulation theorem",
+  "authors": [
+   "Amir Arqand",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2025-02-04T18:37:34Z",
+  "updated": "2026-11-04T16:43:38Z",
+  "summary": "We derive a novel chain rule for a family of channel conditional entropies, covering von Neumann and sandwiched R\u00e9nyi entropies. In the process, we show that these channel conditional entropies are equal to their regularized version, and more generally, additive across tensor products of channels. For the purposes of cryptography, applying our chain rule to sequences of channels yields a new variant of R\u00e9nyi entropy accumulation, in which we can impose some specific forms of marginal-state constraint on the input states to each individual channel. This generalizes a recently introduced security proof technique that was developed to analyze prepare-and-measure QKD with no limitations on the repetition rate. In particular, our generalization yields ``fully adaptive'' protocols that can in principle update the entropy estimation procedure during the protocol itself, similar to the quantum probability estimation framework.",
+  "comment": "See also the independent work [arXiv:2502.01611]. v5 changelog: Final version for publication in Quantum. Clarified the comparison with GEAT and added a figure illustrating the MEAT channel structure",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2611.14044v1",
+  "title": "CV-TF-QKD",
+  "authors": [
+   "Stefano Pirandola"
+  ],
+  "published": "2026-11-10T13:13:00Z",
+  "updated": "2026-11-10T13:13:00Z",
+  "summary": "We introduce a continuous-variable version of twin-field quantum key distribution, using independent Gaussian-modulated coherent states and an untrusted single-photon relay. Full-record reconciliation and a binary phase-disclosure protocol achieve nearly equal asymptotic key rates against collective attacks. At fixed weak input-referred excess noise per arm, both rates per relay use scale as $\\sqrt\u03b7$, where $\u03b7$ is the end-to-end transmissivity. For phase disclosure, we establish composable security against general coherent attacks using a bounded test of preparation intensities and sign-parity complementarity. For specified apparatus parameters, finite-key calculations incorporating detector inefficiency, dark counts, phase fluctuations, and reference overhead predict rates exceeding the pure-loss and matched thermal-loss repeaterless bounds. These results extend the twin-field advantage to Gaussian-modulated continuous-variable quantum cryptography.",
+  "comment": "REVTeX. 37 pages. 6 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "math-ph",
+   "physics.optics"
+  ]
+ },
+ {
+  "id": "2611.03484v1",
+  "title": "On the Failure Probability of Quantum Leftover Hashing with Bad Seeds",
+  "authors": [
+   "Asker Friis Bach",
+   "Isabel Moreno Babuglia",
+   "Jonatan Bohr Brask"
+  ],
+  "published": "2026-11-02T17:28:27Z",
+  "updated": "2026-11-02T17:28:27Z",
+  "summary": "We study hashing against quantum adversaries, as used in cryptographic applications, and provide bounds on the probability of failure in practical settings where seeds might be reused and might be non-ideal. Randomness extraction and privacy amplification are key components of quantum cryptographic protocols, such as quantum randomness generation or key distribution, that allow the compression of partially secure raw data into shorter output with high security. To ensure the security of any cryptographic construction that integrates them, it is desirable to establish composable security. This can be done by using methods based on universal hashing and leveraging the general leftover hash lemma, which allows extraction of near-uniform random numbers from an imperfect entropy source by sampling from an almost two-universal family of hash functions using a seed. This approach is taken in many practical implementations, commonly using Toeplitz hashing. The lemma provides an upper bound $\\varepsilon$ on the distance of the output to uniform randomness, which holds on average over the choice of seeds. It makes no claim that any particular seed yields near-uniform random numbers. This poses a problem for practical applications where a seed is sampled once and reused for many rounds (blockwise hashing). Here, we study the subset of \\textit{bad} seeds yielding far-from-uniform outputs. We show that randomness extraction against quantum side information is guaranteed to produce $\u03b4$-close-to-uniform random numbers except with failure probability $\\left(\\frac{\\varepsilon}\u03b4\\right)^2$. This result is generalised to blockwise hashing providing a guarantee of the security of $k$ rounds except with failure probability $\\big(\\frac{(2k-1)\\varepsilon}\u03b4\\big)^2$. Moreover, we extend the general leftover hash lemma to blockwise hashing and relax the assumption of almost two-universality.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.IT"
+  ]
+ },
+ {
+  "id": "2609.23234v1",
+  "title": "Loss-Tolerant Quantum Position Verification for Metropolitan Area Networks",
+  "authors": [
+   "Wen Yu Kon",
+   "Niccol\u00f2 Bigagli",
+   "Andrew Conrad",
+   "Taylor Shields",
+   "Fatih Kaleoglu",
+   "Ignatius William Primaatmaja",
+   "Alexander Craddock",
+   "RJ Pisani",
+   "Mael Flament",
+   "Jude Seeber",
+   "Omar Amer",
+   "Charles Lim",
+   "Xinhua Ling",
+   "Rob Otter",
+   "Kaushik Chakraborty",
+   "Mehdi Namazi"
+  ],
+  "published": "2026-09-19T22:22:24Z",
+  "updated": "2026-09-19T22:22:24Z",
+  "summary": "A spacetime seal, a cryptographic guarantee that a digital event has occurred at an approved location and time, can augment a digital signature with location attestation for legal, financial, and regulatory use cases. In adversarial settings any purely classical realization of such a seal can be spoofed. Quantum position verification (QPV) offers a physics-based solution, exploiting the no-cloning theorem and the no-signaling principle to certify a party's spacetime coordinates. While the feasibility of QPV has been recently shown via entanglement- and coherent light-based protocols, achieving loss tolerance for these schemes substantially increases implementation complexity at metropolitan scales. Here, we introduce and experimentally demonstrate a loss-tolerant QPV (LT-QPV) protocol whose security is independent of channel loss. We prove finite-size security against quantum polynomial-time entangled adversaries in the quantum random oracle model instantiated with cryptographically secure hash functions. Implemented entirely with commercial off-the-shelf components, our system certifies position within 22 minutes of net data collection time against a restricted adversary, with a clear path to real-time certification (<1s) with upgraded hardware. Our architecture, requiring only a single quantum verifier node alongside classical infrastructure, is naturally compatible with metropolitan-area quantum networks, establishing the foundations for scalable, physics-backed spacetime certification as a deployable service.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2609.13367v1",
+  "title": "High-rate multipartite quantum secret sharing with composable security",
+  "authors": [
+   "Russell M. J. Brooks",
+   "Joseph Ho",
+   "Joseph Niblo",
+   "Janka Memmen",
+   "Anna Pappa",
+   "Jens Eisert",
+   "Nathan Walk",
+   "Alessandro Fedrizzi"
+  ],
+  "published": "2026-09-11T18:00:00Z",
+  "updated": "2026-09-11T18:00:00Z",
+  "summary": "Future quantum communication networks will conceivably support cryptographic tasks that require entanglement among more than two users. Quantum secret sharing is a prime example where entanglement provides a direct means to coordinate untrusted parties with security from eavesdropping in a multi-party setting. However, the canonical GHZ-based protocols can be vulnerable to participant attacks, in which untrusted parties try to learn the secret without collaborating. Here, we experimentally evaluate a discrete-variable $(n,n)$-threshold quantum secret-sharing protocol whose finite-key analysis provides composable security against general attacks, including participant attacks. Using two domain-engineered entangled photon pair sources, we generate 4-qubit GHZ states at rates above $5\\times10^3$ fourfold events per second and a maximum asymptotic secret key rate of $750 \\pm 10$ bits per second. We then distribute the state through a 4-arm star network comprising 20km of fibre in total. From the measured event rates and error statistics, we infer that a randomised 24-hour execution with the optimised basis probability would yield a composable finite-key lower bound of 8.7 Mbits, under the assumption that the measured source and device statistics remain stationary.",
+  "comment": "10 pages, 8 figures, letter",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.32634v1",
+  "title": "From Link Availability to Deadline-Constrained Key Service: A Feasibility Framework for Mobile Free-Space Quantum Key Distribution",
+  "authors": [
+   "Hasan Abbas Al-Mohammed"
+  ],
+  "published": "2026-10-23T13:46:19Z",
+  "updated": "2026-10-23T13:46:19Z",
+  "summary": "Mobile free-space quantum key distribution (QKD) links can provide secret bits intermittently, whereas applications may need cryptographic key material at specified times. Optical feasibility, positive finite-key output, and deadline-compliant key service are consequently different claims. This technical note formalizes their separation through a time-indexed, security-qualified arrival process and a key-inventory model. Under explicitly stated assumptions, an elementary prefix-feasibility condition characterizes whether all demands can be served without borrowing keys from future contact windows. A stylized finite block model then illustrates why positive long-run optical availability does not ensure positive finite-key output when observations are fragmented into short contacts. Two transparent numerical examples distinguish total key yield from key delivery time and show the conditional benefit of pooling data across acquisition windows. The analysis is intended as a systems-level accounting and benchmarking framework, not a new QKD security proof or a demonstration of hardware performance. It identifies measurements and security assumptions needed to evaluate train, UAV, high-altitude-platform, and satellite-assisted optical QKD against application-level service requirements.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.19039v1",
+  "title": "Combining Post-Quantum Cryptography and Quantum Key Distribution: Taxonomy, Constructions, Proofs, Standards, Deployments and Open Problems",
+  "authors": [
+   "Mona Alotaibi",
+   "Noora Fetais",
+   "Saif Al-Kuwari"
+  ],
+  "published": "2026-10-13T18:28:12Z",
+  "updated": "2026-10-13T18:28:12Z",
+  "summary": "Post-quantum cryptography (PQC) and quantum key distribution (QKD) address the quantum threat from opposite directions: PQC replaces vulnerable public-key algorithms with schemes believed to resist quantum cryptanalysis, while QKD derives keys whose secrecy rests on physical assumptions rather than computational ones. Because each approach has a distinct failure mode, a growing body of work combines them so that a session key remains secure if either component holds. We first establish the deployed baseline, hybrid classical-plus-PQC key exchange, against which QKD-augmented designs must be judged. We then propose a taxonomy of hybrid PQC-QKD designs along eight dimensions (integration layer, combiner construction, authentication scope and source, QKD topology, trusted entities, key-delivery interface, classical component, and evidence type), and use it to compare published protocols, including Muckle and its successors, MACsec and TLS integrations, and IKEv2 mechanisms standardised in RFCs 8784, 9370, and 9867. We examine key-combiner constructions in light of the KEM-combiner literature and of NIST, ETSI, and ITU-T guidance, and map the security arguments for hybrid PQC-QKD protocols onto a common grid of security model, assumptions, permitted compromise, established guarantee, and limitations. We synthesise deployment evidence from metropolitan and national QKD networks, distinguishing the few testbeds that have run PQC in the key path from pure-QKD deployments, and summarise the standards and policy landscape, including the positions of national security agencies that recommend against relying on QKD alone. We close with open problems: authentication of the QKD classical channel, shared-infrastructure threat models, device certification versus formal proofs, formal verification of hybrid handshakes, and the lack of peer-reviewed deployment economics.",
+  "comment": "34 pages, 15 tables, 3 figures. Survey; submitted to ACM Computing Surveys",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2612.23530v1",
+  "title": "Tighter phase-error bound from joint finite statistics in decoy-state BB84",
+  "authors": [
+   "Xiang Wang",
+   "Jia-Xuan Li",
+   "Feng-Yu Lu",
+   "Zhen-Qiang Yin",
+   "Shuang Wang",
+   "Wei Chen",
+   "De-Yong He",
+   "Guang-Can Guo",
+   "Zheng-Fu Han"
+  ],
+  "published": "2026-12-15T01:17:47Z",
+  "updated": "2026-12-15T01:17:47Z",
+  "summary": "Finite statistical fluctuations limit the performance of quantum key distribution, particularly in free-space and mobile links where channel loss and short communication windows restrict data collection. In conventional phase-error estimation for decoy-state BB84, combining separate worst-case estimates of single-photon detection and error counts can introduce additional conservatism. Here, we develop a joint finite-statistics approach that obtains a tighter phase-error bound by consistently accounting for these counts within the constraints imposed by decoy-state estimation. We prove that the method preserves the original parameter-estimation failure budget and composable-security guarantee, without modifying the underlying quantum communication protocol. Simulations using both analytical and numerical statistical tools show higher secret-key rates and reduced sifted-data requirements for positive key generation in the investigated finite-block regime, with the largest relative gains near the positive-key threshold. By reducing finite-data requirements, this approach may facilitate secure key generation during short communication windows in satellite-to-ground and mobile-platform links, supporting the development of more flexible quantum networks.",
+  "comment": "11 pages, 1 figure",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2502.02973v1",
+  "title": "Certified Random Number Generation using Quantum Computers",
+  "authors": [
+   "Pingal Pratyush Nath",
+   "Aninda Sinha",
+   "Urbasi Sinha"
+  ],
+  "published": "2025-02-05T08:19:18Z",
+  "updated": "2025-02-05T08:19:18Z",
+  "summary": "In recent decades, quantum technologies have made significant strides toward achieving quantum utility. However, practical applications are hindered by challenges related to scaling the number of qubits and the depth of circuits. In this paper, we investigate how current quantum computers can be leveraged for practical applications, particularly in generating secure random numbers certified by Quantum Mechanics. While random numbers can be generated and certified in a device-independent manner through the violation of Bell's inequality, this method requires significant spatial separation to satisfy the no-signaling condition, making it impractical for implementation on a single quantum computer. Instead, we employ temporal correlations to generate randomness by violating the Leggett-Garg inequality, which relies on the No-Signaling in Time condition to certify randomness, thus overcoming spatial constraints. By applying this protocol to existing quantum computers, we demonstrate the feasibility of secure, semi-device-independent random number generation using low-depth circuits with single-qubit gates.",
+  "comment": null,
+  "journal_ref": "Front. Quantum Sci. Technol. 4:1661544.(2025)",
+  "doi": "10.3389/frqst.2025.1661544",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2504.12248v2",
+  "title": "R\u00e9nyi security framework against coherent attacks applied to decoy-state QKD",
+  "authors": [
+   "Lars Kamin",
+   "John Burniston",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2025-04-16T16:54:23Z",
+  "updated": "2025-10-13T19:30:54Z",
+  "summary": "We develop a flexible and robust framework for finite-size security proofs of quantum key distribution (QKD) protocols under coherent attacks, applicable to both fixed- and variable-length protocols. Our approach achieves high finite-size key rates across a broad class of protocols while imposing minimal requirements. In particular, it eliminates the need for restrictive conditions such as limited repetition rates or the implementation of virtual tomography procedures. To achieve this goal, we introduce new numerical techniques for the evaluation of sandwiched conditional R\u00e9nyi entropies. In doing so, we also find an alternative formulation of the \"QKD cone\" studied in previous work. We illustrate the versatility of our framework by applying it to several practically relevant protocols, including decoy-state protocols. Furthermore, we extend the analysis to accommodate realistic device imperfections, such as independent intensity and phase imperfections. Overall, our framework provides both greater scope of applicability and better key rates than existing techniques, especially for small block sizes, hence offering a scalable path toward secure quantum communication under realistic conditions",
+  "comment": "Updated proofs in App. F and G. Updated figures and improved analysis of intensity imperfections",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2601.20761v2",
+  "title": "Anytime-Valid Quantum State Tomography via Confidence Sequences",
+  "authors": [
+   "Aldo Cumitini",
+   "Luca Barletta",
+   "Osvaldo Simeone"
+  ],
+  "published": "2026-01-28T16:49:28Z",
+  "updated": "2026-05-15T10:48:28Z",
+  "summary": "In this letter, we address the problem of developing quantum state tomography (QST) methods that remain valid at any time during a sequence of measurements. Specifically, the aim is to provide a rigorous quantification of the uncertainty associated with the current state estimate as data are acquired incrementally. To this end, the proposed framework augments existing QST techniques by associating current point estimates of the state with confidence sets that are guaranteed to contain the true quantum state with a user-defined probability. The methodology is grounded in recent statistical advances in anytime-valid confidence sequences. Numerical results confirm the theoretical coverage properties of the proposed anytime-valid QST.",
+  "comment": "Paper submitted to an IEEE journal",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.IT",
+   "math.ST"
+  ]
+ },
+ {
+  "id": "2601.03829v1",
+  "title": "Finite-size security of QKD: comparison of three proof techniques",
+  "authors": [
+   "Gabriele Staffieri",
+   "Giovanni Scala",
+   "Cosmo Lupo"
+  ],
+  "published": "2026-01-07T11:48:27Z",
+  "updated": "2026-01-07T11:48:27Z",
+  "summary": "We compare three proof techniques for composable finite-size security of quantum key distribution under collective attacks, with emphasis on how the resulting secret-key rates behave at practically relevant block lengths. As a benchmark, we consider the BB84 protocol and evaluate finite-size key-rate estimates obtained from entropic uncertainty relations (EUR), from the asymptotic equipartition property (AEP), and from a direct finite-block analysis based on the conditional min-entropy, which we refer to as the finite-size min-entropy (FME) approach. For BB84 we show that the EUR-based bound provides the most favorable performance across the considered parameter range, while the AEP bound is asymptotically tight but can become overly pessimistic at moderate and small block sizes, where it may fail to certify a positive key. The FME approach remains effective in this small-block regime, yielding nonzero rates in situations where the AEP estimate vanishes, although it is not asymptotically optimal for BB84. These results motivate the use of FME-type analyses for continuous-variable protocols in settings where tight EUR-based bounds are unavailable, notably for coherent-state schemes where current finite-size analyses typically rely on AEP-style corrections.",
+  "comment": "8 pages, 4 figures",
+  "journal_ref": "Eur. Phys. J. Plus 141, 754 (2026)",
+  "doi": "10.1140/epjp/s13360-026-07915-y",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2511.10584v4",
+  "title": "Finite-size quantum key distribution rates from R\u00e9nyi entropies using conic optimization",
+  "authors": [
+   "Mariana Navarro",
+   "Andr\u00e9s Gonz\u00e1lez Lorente",
+   "Pablo V. Parellada",
+   "Carlos Pascual-Garc\u00eda",
+   "Mateus Ara\u00fajo"
+  ],
+  "published": "2025-11-13T18:25:01Z",
+  "updated": "2026-10-14T08:32:11Z",
+  "summary": "Finite-size general security proofs for quantum key distribution based on R\u00e9nyi entropies have recently been introduced. These approaches are more flexible and provide tighter bounds on the secret key rate than traditional formulations based on the von Neumann entropy. However, deploying them requires minimizing the conditional R\u00e9nyi entropy, a difficult optimization problem that has hitherto been tackled using ad-hoc techniques based on the Frank-Wolfe algorithm, which are unstable and can only handle particular cases. In this work, we introduce a method based on non-symmetric conic optimization for solving this problem. Our technique is fast, reliable, and completely general. We illustrate its performance on several protocols, whose results represent an improvement over the state of the art.",
+  "comment": "40 pages, 5 figures. v2: Added section 3.4 and extended Remark 1. v3: Added benchmarks. v4: Closer to the published version",
+  "journal_ref": "PRX Quantum 7, 033051 (2026)",
+  "doi": "10.1103/bf9s-m4jb",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2609.33597v1",
+  "title": "The Price of Peeking: Anytime-Valid Leakage Detection on ML-KEM EM Traces",
+  "authors": [
+   "Georgios Feretzakis",
+   "Alexandros Papaspyridis"
+  ],
+  "published": "2026-09-27T14:14:10Z",
+  "updated": "2026-09-27T14:14:10Z",
+  "summary": "Side-channel evaluators routinely inspect leakage tests while acquisition is still running, and extend or stop the campaign based on what they see. Fixed-horizon screening such as the Welch $t$-test with threshold $|t|>4.5$ gives no error guarantee for this monitored decision rule. We study anytime-valid leakage detection based on testing by betting: SKIT-type swap-pair e-processes whose false-alarm probability is controlled uniformly over time under an explicit conditional symmetry null. In matched comparisons that share the frozen witness, rows and payoff, first-crossing detection needed 1.68-2.00$\\times$ the traces of a fixed-horizon randomization test at 80% detection on synthetic streams, and 1.68-2.38$\\times$ on degraded recordings from an open ML-KEM electromagnetic dataset with the primary Ridge witness at $\u03b1=0.05$. With the same primary witness and level, on undegraded reference and pqm4 recordings the monitored procedure stopped early: its median stopping point was 62-72 and 146-316 evaluation traces, i.e. 2-8% of a conservative 4096-trace budget. Under exact designed nulls on the recorded backgrounds, repeated-look $|t|>4.5$ screening over all 13000-20000 samples raised a false alarm in 2.7-12.9% of replicates, against 0.0-4.7% for terminal-only screening and no rejection by a sample-wise e-Bonferroni process, which in a prespecified follow-up detected natural-label associations in 4 of 4 backgrounds after 840-3288 traces. All recordings come from one device, and natural-label results are descriptive; we state the assumptions each claim requires.",
+  "comment": "29 pages, 7 figures, 13 tables. Code and aggregate results: https://github.com/securagenai/price-of-peeking",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2611.16774v1",
+  "title": "Inter-city 18.9 km free-space QKD over a dense urban corridor",
+  "authors": [
+   "Ignacio H. L\u00f3pez Grande",
+   "Nicolas Linale",
+   "Giacomo Paganini",
+   "Achraf El Bouazzaoui",
+   "Adri\u00e1n S. Blanca",
+   "Ilektra Karakosta-Amarantidou",
+   "Manu Canals i Codina",
+   "Adam Vall\u00e9s",
+   "Andrea Gorni",
+   "Jorge Fuenzalida",
+   "Evelyn A. Ortega",
+   "Valerio Pruneri"
+  ],
+  "published": "2026-11-12T13:20:16Z",
+  "updated": "2026-11-12T13:20:16Z",
+  "summary": "Terrestrial free-space quantum key distribution (QKD) provides a flexible complement to fiber-based networks, but its deployment over long horizontal paths in dense metropolitan environments remains challenging, as atmospheric turbulence, demanding pointing and tracking requirements, and operational constraints can substantially increase system complexity. We experimentally demonstrate the operation of a decoy-state BB84 system over an 18.9~km free-space link across a densely populated urban area in the metropolitan region of Barcelona using an aviation-compliant optical architecture. The system operates at 785~nm using room-temperature single-photon detectors and requires no adaptive optics at the receiver. The modular QKD transmitter, based on a deployment-oriented design, is interfaced with a versatile free-space optical terminal and an independent GPS-disciplined synchronization architecture, facilitating its integration into heterogeneous optical infrastructures. We present the transmitter performance and optical-link characteristics, together with a 40-minute field test characterized by an average channel attenuation of approximately 19~dB and a mean QBER of 1.31\\%. From the measured channel parameters, we estimate an average finite-size secret key rate exceeding 11~kbit/s. These results demonstrate the feasibility of inter-city free-space QKD over dense urban areas using a comparatively simple architecture.",
+  "comment": "16 pages, 10 figures, 1 table",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.01792v1",
+  "title": "Learnt Attacks on Quantum Key Distribution under Channel Noise and Device Drift",
+  "authors": [
+   "Marcel Mordarski",
+   "Benjamin Gras",
+   "Abdelrahman Shehata",
+   "Daniel Budina",
+   "Roberto Bondesan"
+  ],
+  "published": "2026-10-01T14:36:30Z",
+  "updated": "2026-10-01T14:36:30Z",
+  "summary": "Quantum key distribution (QKD) links are provisioned from security analyses of stationary channels, whereas the devices that determine the channel drift between recalibrations. Whether an eavesdropper who cannot alter the channel's own noise gains by following that drift has not been quantified. Adaptive eavesdropping is posed here as a constrained Markov decision process in which the attacker selects one circuit per round while the noise level follows an Ornstein--Uhlenbeck process and the abort condition is a budget over each block of rounds. The value of adaptation is bounded by the best fixed circuit and a dynamic-programming upper bound. The actions are learnt attacks. Whereas Decker et al. trained a parametrised circuit on a fixed gate template against a fixed channel, here the gate structure and rotation angles are searched jointly. This yields circuits compact enough to form a discrete action set, extending the construction to noise models lacking a known template, including the amplitude damping channel. On device-independent E91 under bilateral depolarising noise, a reinforcement-learning attacker raises her Holevo information from $0.135$ for the best fixed circuit to $0.348$ at zero detection, $98\\%$ of the upper bound. On BB84 under a drifting bit-flip channel, she exceeds a conservative noise-indexed rule by $0.024$ in fidelity, reaching $99\\%$ of the upper bound. Under stationary noise, the attacker's gain from basis asymmetry changes sign between an averaged and a per-basis error-rate constraint. The search, started from random gate sequences, recovers the analytical cloners and the collective-attack key rate, and meets the lower bound of the Winick--L\u00fctkenhaus--Coles objective from above.",
+  "comment": "Presented as submission 202 at QCrypt 2026 qcrypt.net/2026/technical/accepted-papers/. A parallel work exploring the machine-learning aspects of this approach, titled \"Sparsity for Free: A Budget-Induced Equilibrium in Joint Topology-Parameter Search'', has been accepted for NeurIPS 2026",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR",
+   "cs.IT",
+   "cs.LG"
+  ]
+ },
+ {
+  "id": "2612.26575v1",
+  "title": "An Absorbing Problem: Second-Order Key Recovery from the Masked Keccak Absorption of a Unified ML-KEM/ML-DSA FPGA Implementation",
+  "authors": [
+   "Peio Urrutibeaskoa",
+   "Diego Munuera",
+   "Patrik Dobias",
+   "Lukas Malina",
+   "Unai Rioja"
+  ],
+  "published": "2026-12-16T13:39:00Z",
+  "updated": "2026-12-16T13:39:00Z",
+  "summary": "The transition to post-quantum cryptography has moved from standardization to deployment, and hardware accelerators for the NIST standards FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) are now becoming available. To resist side-channel analysis, these designs usually adopt the masking countermeasure, which splits every sensitive value into shares so that no single share depends on the secret. In hardware, however, a first-order masked implementation may update both shares of a value in the same clock cycle. When it does, a second-order dependency can collapse into a single univariate sample, so a design that is secure at first order may still admit a far cheaper attack than its masking order suggests. We study this effect on a recently proposed unified first-order masked ML-DSA/ML-KEM FPGA architecture. We find no exploitable first-order leakage, but identify a second-order leakage in the masked Keccak absorption during the Fujisaki-Okamoto re-encryption of ML-KEM decapsulation, where this same-cycle share update exposes the Hamming weight of the unmasked message in the variance of the leakage. Using chosen ciphertexts that reduce each message bit to a single secret coefficient, a univariate second-order CPA recovers the full ML-KEM-768 secret key from 9M traces and key enumeration. We further propose a low-cost countermeasure that randomises the pre-absorption state without modifying the masking scheme and we validate it experimentally and observe no exploitable second-order leakage. Our findings indicate that, for masked post-quantum hardware, first-order masking is necessary but not sufficient, and motivate second-order evaluation in order to know the actual security level of an implementation.",
+  "comment": "27 pages, 8 figures, 2 tables. Power-trace dataset and countermeasure source code available at https://doi.org/10.5281/zenodo.25195575",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2612.37764v1",
+  "title": "Statistical intrusion detection in quantum key distribution through calibrated tests of channel integrity",
+  "authors": [
+   "Jose Luis Rosales"
+  ],
+  "published": "2026-12-22T15:34:40Z",
+  "updated": "2026-12-22T15:34:40Z",
+  "summary": "An intruder can disturb the quantum correlations used for key generation while the receivers continue to register detections at the expected rate. We present a statistical method for detecting such intrusions in quantum key distribution (QKD) links. An initial calibration under trusted conditions establishes the expected measurement statistics of each link. We compare new records with this reference, control the probability of false alarms across the network and calculate the probability of detecting a specified intervention for a given sample size. For partial intercept--resend in BBM92 and BB84, the excess error rates in two complementary bases determine the fraction of signals intercepted and the intruder's basis preference under the calibrated response model. We derive the conditions for this reconstruction with general projective measurements and identify the corresponding observables and limits for E91, B92, measurement-device-independent and continuous-variable QKD.",
+  "comment": "The author acknowledges support from the Complementary Actions of MadQuantum-CM programme of the Comunidad de Madrid (M260021204), and the Hub Nacional de Comunicaciones Cu\u00e1nticas of the Ministerio para la Transformaci\u00f3n Digital y de la Funci\u00f3n P\u00fablica, Spain (TSI-100152-2025-1)",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "stat.AP"
+  ]
+ },
+ {
+  "id": "2311.01600v3",
+  "title": "Security Proof for Variable-Length Quantum Key Distribution",
+  "authors": [
+   "Devashish Tupkary",
+   "Ernest Y. -Z. Tan",
+   "Norbert L\u00fctkenhaus"
+  ],
+  "published": "2023-11-02T21:14:23Z",
+  "updated": "2024-05-10T19:14:01Z",
+  "summary": "We present a security proof for variable-length QKD in the Renner framework against IID collective attacks. Our proof can be lifted to coherent attacks using the postselection technique. Our first main result is a theorem to convert a series of security proofs for fixed-length protocols satisfying certain conditions to a security proof for a variable-length protocol. This conversion requires no new calculations, does not require any changes to the final key lengths or the amount of error-correction information, and at most doubles the security parameter. Our second main result is the description and security proof of a more general class of variable-length QKD protocols, which does not require characterizing the honest behaviour of the channel connecting the users before the execution of the QKD protocol. Instead, these protocols adaptively determine the length of the final key, and the amount of information to be used for error-correction, based upon the observations made during the protocol. We apply these results to the qubit BB84 protocol, and show that variable-length implementations lead to higher expected key rates than the fixed-length implementations.",
+  "comment": "Minor updates to match published version",
+  "journal_ref": null,
+  "doi": "10.1103/PhysRevResearch.6.023002",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2309.03789v2",
+  "title": "Pilot-reference-free continuous-variable quantum key distribution with efficient decoy-state analysis",
+  "authors": [
+   "Anran Jin",
+   "Xingjian Zhang",
+   "Liang Jiang",
+   "Richard V. Penty",
+   "Pei Zeng"
+  ],
+  "published": "2023-09-07T15:40:05Z",
+  "updated": "2025-08-04T03:40:17Z",
+  "summary": "Continuous-variable quantum key distribution (CV QKD) using optical coherent detectors is practically favorable due to its low implementation cost, flexibility of wavelength division multiplexing, and compatibility with standard coherent communication technologies. However, the security analysis and parameter estimation of CV QKD are complicated due to the infinite-dimensional latent Hilbert space. Also, the transmission of strong reference pulses undermines the security and complicates the experiments. In this work, we tackle these two problems by presenting a time-bin-encoding CV protocol with a simple phase-error-based security analysis valid under general coherent attacks. With the key encoded into the relative intensity between two optical modes, the need for global references is removed. Furthermore, phase randomization can be introduced to decouple the security analysis of different photon-number components. We can hence tag the photon number for each round, effectively estimate the associated privacy using a carefully designed coherent-detection method, and independently extract encryption keys from each component. Simulations manifest that the protocol using multi-photon components increases the key rate by two orders of magnitude compared to the one using only the single-photon component. Meanwhile, the protocol with four-intensity decoy analysis is sufficient to yield tight parameter estimation with a short-distance key-rate performance comparable to the best Bennett-Brassard-1984 implementation.",
+  "comment": "34 pages, 8 figures, 7 tables. Comments are welcome",
+  "journal_ref": "Photon. Res. 13, 2013-2032 (2025)",
+  "doi": "10.1364/PRJ.546543",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2503.12952v2",
+  "title": "Performance Analysis and Industry Deployment of Post-Quantum Cryptography Algorithms",
+  "authors": [
+   "Elif Dicle Demir",
+   "Buse Bilgin",
+   "Mehmet Cengiz Onbasli"
+  ],
+  "published": "2025-03-17T09:06:03Z",
+  "updated": "2025-03-31T17:36:36Z",
+  "summary": "As quantum computing advances, modern cryptographic standards face an existential threat, necessitating a transition to post-quantum cryptography (PQC). The National Institute of Standards and Technology (NIST) has selected CRYSTALS-Kyber and CRYSTALS-Dilithium as standardized PQC algorithms for secure key exchange and digital signatures, respectively. This study conducts a comprehensive performance analysis of these algorithms by benchmarking execution times across cryptographic operations such as key generation, encapsulation, decapsulation, signing, and verification. Additionally, the impact of AVX2 optimizations is evaluated to assess hardware acceleration benefits. Our findings demonstrate that Kyber and Dilithium achieve efficient execution times, outperforming classical cryptographic schemes such as RSA and ECDSA at equivalent security levels. Beyond technical performance, the real-world deployment of PQC introduces challenges in telecommunications networks, where large-scale infrastructure upgrades, interoperability with legacy systems, and regulatory constraints must be addressed. This paper examines the feasibility of PQC adoption in telecom environments, highlighting key transition challenges, security risks, and implementation strategies. Through industry case studies, we illustrate how telecom operators are integrating PQC into 5G authentication, subscriber identity protection, and secure communications. Our analysis provides insights into the computational trade-offs, deployment considerations, and standardization efforts shaping the future of quantum-safe cryptographic infrastructure.",
+  "comment": "6 pages, 3 tables",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2412.18285v2",
+  "title": "Device-independent, megabit-rate quantum random number generator with beam-splitter-free architecture and live Bell test certification",
+  "authors": [
+   "Ayan Kumar Nai",
+   "Vimlesh Kumar",
+   "M. Ebrahim-Zadeh",
+   "G. K. Samanta"
+  ],
+  "published": "2024-12-24T08:43:54Z",
+  "updated": "2025-03-22T11:05:52Z",
+  "summary": "Device-independent quantum random number generators (DI-QRNGs) are crucial for information processing, ensuring certified quantumness and genuine randomness. However, existing implementations often face low bit rates due to quantumness testing challenges. Here, we present a high-bit-rate DI-QRNG with live quantumness certification through the Bell test. Using spontaneous parametric down-conversion in a polarization Sagnac interferometer, we generate entangled pair-photons at diametrically opposite points on an annular ring with strong spatial and temporal correlations. Dividing the ring into six diametrically opposite sections, we create three entangled photon sources that exhibit bias-free quantum mechanical randomness from a single resource. By utilizing the coincidence counts of pair-photons from two sources, we generate raw bits, while the third source simultaneously measures the Bell's parameter without any loss of QRNG bits. We have generated 90 million raw bits in 46.4 seconds with the Bell parameter (S $>$ 2), with a minimum entropy extraction ratio exceeding 97$\\%$. Post-processed using a Toeplitz matrix, the DI-QRNG achieves a bit rate of 1.8 Mbps, passing all NIST 800-22 and TestU01 tests. In the absence of Bell's parameter for a non-maximally entangled state, $g^{(2)}(0)$ can be the metric for quantumness measure. Scalable and beam-splitter-free, this megabit-rate DI-QRNG is ideal for practical applications.",
+  "comment": "arXiv admin note: text overlap with arXiv:2410.00440",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2603.28846v2",
+  "title": "Securing Elliptic Curve Cryptocurrencies against Quantum Vulnerabilities: Resource Estimates and Mitigations",
+  "authors": [
+   "Ryan Babbush",
+   "Adam Zalcman",
+   "Craig Gidney",
+   "Michael Broughton",
+   "Tanuj Khattar",
+   "Hartmut Neven",
+   "Thiago Bergamaschi",
+   "Justin Drake",
+   "Dan Boneh"
+  ],
+  "published": "2026-03-30T17:59:25Z",
+  "updated": "2026-04-15T16:50:58Z",
+  "summary": "This whitepaper seeks to elucidate implications that the capabilities of developing quantum architectures have on blockchain vulnerabilities and mitigation strategies. First, we provide new resource estimates for breaking the 256-bit Elliptic Curve Discrete Logarithm Problem, the core of modern blockchain cryptography. We demonstrate that Shor's algorithm for this problem can execute with either <1200 logical qubits and <90 million Toffoli gates or <1450 logical qubits and <70 million Toffoli gates. In the interest of responsible disclosure, we use a zero-knowledge proof to validate these results without disclosing attack vectors. On superconducting architectures with 1e-3 physical error rates and planar connectivity, those circuits can execute in minutes using fewer than half a million physical qubits. We introduce a critical distinction between fast-clock (such as superconducting and photonic) and slow-clock (such as neutral atom and ion trap) architectures. Our analysis reveals that the first fast-clock CRQCs would enable on-spend attacks on public mempool transactions of some cryptocurrencies. We survey major cryptocurrency vulnerabilities through this lens, identifying systemic risks associated with advanced features in some blockchains such as smart contracts, Proof-of-Stake consensus, and Data Availability Sampling, as well as the enduring concern of abandoned assets. We argue that technical solutions would benefit from accompanying public policy and discuss various frameworks of digital salvage to regulate the recovery or destruction of dormant assets while preventing adversarial seizure. We also discuss implications for other digital assets and tokenization as well as challenges and successful examples of the ongoing transition to Post-Quantum Cryptography (PQC). Finally, we urge all vulnerable cryptocurrency communities to join the ongoing migration to PQC without delay.",
+  "comment": "57 pages, 14 figures. v2 patches software bug enabling exploit against ZKP soundness",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2602.06362v1",
+  "title": "Semi-Device-Independent Quantum Random Number Generator Resistant to General Attacks",
+  "authors": [
+   "Zhenguo Lu",
+   "Jundong Wu",
+   "Yu Zhang",
+   "Shaobo Ren",
+   "Xuyang Wang",
+   "Hongyi Zhou",
+   "Yongmin Li"
+  ],
+  "published": "2026-02-06T03:47:12Z",
+  "updated": "2026-02-06T03:47:12Z",
+  "summary": "Quantum random number generators (QRNGs) produce true random numbers based on the inherent randomness of quantum theory, rendering them a foundational segment of quantum cryptography. Distinguished from trusted-device QRNGs whose security depends on characterized devices, semi-device-independent (semi-DI) QRNGs permit partial devices to be defective or even maliciously manipulated, which achieves a good trade-off between generation rate and security. In this paper, we propose a semi-DI QRNG that resists general attacks while accounting for finite-size effects. The protocol requires no rigorous characterization of the source and measurement devices other than limiting the energy of the emitted states, significantly reducing the demands on practical QRNG systems. Leveraging the tight Kato inequality for correlated variables, we show that our protocol generates more randomness than it consumes. Furthermore, we demonstrate the scheme on a continuous-variable system with ternary inputs of states. Heterodyne detection is employed to enable phase compensation through data postprocessing, alleviating the stringent requirement on system stability. The system operates at 100 MHz, achieving a net random number generation rate of 1.165 Mbps at 5.3x10^9 rounds. Our work offers a promising approach to achieve both the robust security and high generation rate with a simple experimental setup.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2405.16578v3",
+  "title": "A consolidated and accessible security proof for finite-size decoy-state quantum key distribution",
+  "authors": [
+   "Jerome Wiesemann",
+   "Jan Krause",
+   "Devashish Tupkary",
+   "Norbert L\u00fctkenhaus",
+   "Davide Rusca",
+   "Nino Walenta"
+  ],
+  "published": "2024-05-26T14:13:33Z",
+  "updated": "2026-03-16T18:54:14Z",
+  "summary": "In recent years, quantum key distribution (QKD) has evolved from a scientific research field to a commercially available security solution, supported by mathematically formulated security proofs. However, since the knowledge required for a full understanding of a security proof is scattered across numerous publications, it has proven difficult to gain a comprehensive understanding of all steps involved in the process and their limitations without considerable effort and attention to detail. Our paper aims to address this issue by providing a rigorous and comprehensive security proof for the finite-size 1-decoy and 2-decoy BB84 protocols against coherent attacks within Renner's entropic uncertainty relation framework. We resolve important technical flaws found in previous works regarding the fixed-length treatment of protocols and the careful handling of acceptance testing. To this end, we provide various technical arguments, including an analysis accounting for the important distinction of the 1-decoy protocol where statistics are computed after error correction, along with a slight improvement of the secure-key length. We also explicitly clarify the aspect of conditioning on events, addressing a technical detail often overlooked and essential for rigorous proofs. We extensively consolidate and unify concepts from many works, thoroughly discussing the underlying assumptions and resolving technical inconsistencies. Therefore, our contribution represents a significant advancement towards a broader and deeper understanding of QKD security proofs.",
+  "comment": "Accepted in Quantum. Added key rate plot and minor restructuring of the manuscript",
+  "journal_ref": "Quantum 10, 2037 (2026)",
+  "doi": "10.22331/q-2026-03-23-2037",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2403.11851v3",
+  "title": "Postselection technique for optical Quantum Key Distribution with improved de Finetti reductions",
+  "authors": [
+   "Shlok Nahar",
+   "Devashish Tupkary",
+   "Yuming Zhao",
+   "Norbert L\u00fctkenhaus",
+   "Ernest Y. -Z. Tan"
+  ],
+  "published": "2024-03-18T15:01:43Z",
+  "updated": "2024-10-17T02:36:50Z",
+  "summary": "The postselection technique is an important proof technique for proving the security of quantum key distribution protocols against coherent attacks. In this work, we go through multiple steps to rigorously apply the postselection technique to optical quantum key distribution protocols. First, we place the postselection technique on a rigorous mathematical foundation by fixing a technical flaw in the original postselection paper. Second, we extend the applicability of the postselection technique to prepare-and-measure protocols by using a de Finetti reduction with a fixed marginal. Third, we show how the postselection technique can be used for decoy-state protocols by tagging the source. Finally, we extend the applicability of the postselection technique to realistic optical setups by developing a new variant of the flag-state squasher. We also improve existing de Finetti reductions, which reduce the effect of using the postselection technique on the key rate. These improvements can be more generally applied to other quantum information processing tasks. As an example to demonstrate the applicability of our work, we apply our results to the time-bin encoded three-state protocol. We observe that the postselection technique performs better than all other known proof techniques against coherent attacks.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": "10.1103/PRXQuantum.5.040315",
+  "categories": [
+   "quant-ph",
+   "math-ph",
+   "physics.optics"
+  ]
+ },
+ {
+  "id": "2510.08797v2",
+  "title": "TAPAS: Datasets for Learning the Learning with Errors Problem",
+  "authors": [
+   "Eshika Saxena",
+   "Alberto Alfarano",
+   "Fran\u00e7ois Charton",
+   "Emily Wenger",
+   "Kristin Lauter"
+  ],
+  "published": "2025-10-09T20:23:06Z",
+  "updated": "2025-12-19T21:47:32Z",
+  "summary": "AI-powered attacks on Learning with Errors (LWE), an important hard math problem in post-quantum cryptography, rival or outperform \"classical\" attacks on LWE under certain parameter settings. Despite the promise of this approach, a dearth of accessible data limits AI practitioners' ability to study and improve these attacks. Creating LWE data for AI model training is time- and compute-intensive and requires significant domain expertise. To fill this gap and accelerate AI research on LWE attacks, we propose the TAPAS datasets, a Toolkit for Analysis of Post-quantum cryptography using AI Systems. These datasets cover several LWE settings and can be used off-the-shelf by AI practitioners to prototype new approaches to cracking LWE. This work documents TAPAS dataset creation, establishes attack performance baselines, and lays out directions for future work.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.LG",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2605.29706v1",
+  "title": "Finite-key feasibility of geostationary quantum key distribution",
+  "authors": [
+   "Vaisakh Mannalath",
+   "V\u00edctor Zapatero",
+   "Marcos Curty"
+  ],
+  "published": "2026-05-28T10:04:37Z",
+  "updated": "2026-05-28T10:04:37Z",
+  "summary": "Quantum key distribution (QKD) via geostationary Earth orbit (GEO) satellites offers a compelling route to continuous, continental-scale secure communications. However, operation in this regime entails extreme channel loss and significant background noise, particularly if daylight operation is desired. We present a comprehensive end-to-end feasibility study of a decoy-state BB84 protocol in a GEO downlink configuration, incorporating variable-length finite-key security and tight statistical bounds to expand the achievable positive-key regime. Our analysis encompasses the principal receiver architectures relevant to downlink QKD and employs a physically realistic channel model that captures the dominant loss and noise mechanisms. We evaluate performance across rural, urban, and coastal environments at multiple wavelengths, including visible Fraunhofer absorption minima and the telecom band. Using historical cloud data across Europe, we forecast the annual secret-key yield across the continent. Through a systematic exploration of the high-dimensional parameter space, we identify key trade-offs and performance bottlenecks that determine feasibility. These results establish practical operating thresholds and provide actionable design guidelines for future GEO-QKD missions.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2609.38306v1",
+  "title": "Making the most of leftovers: Improved privacy amplification for quantum key distribution",
+  "authors": [
+   "Matthew Simon Tan",
+   "Bartosz Regula",
+   "Marco Tomamichel"
+  ],
+  "published": "2026-09-29T18:00:01Z",
+  "updated": "2026-09-29T18:00:01Z",
+  "summary": "The amount of secret key that can be obtained from a quantum key distribution run depends on both the physically observed error rates and the mathematical bounds used to certify security. For finite datasets, conservative bounds force users to discard a substantial fraction of the potentially available key. Here we further refine and extend the privacy amplification bounds achievable through the recent leftover hash lemma of Regula and Tomamichel [arXiv:2603.04493] and incorporate them into the security analysis of quantum key distribution based on entropic uncertainty relations. This improves on state-of-the-art key rates in finite-block regimes, certifying more secret key from the same experimental data without changes to the protocol, and outperforming techniques based on entropy accumulation. The results illustrate how sharper mathematical estimates can directly increase the usable output of a quantum communication system.",
+  "comment": "14+13 pages",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2602.11457v2",
+  "title": "The Pinnacle Architecture: Reducing the cost of breaking RSA-2048 to 100 000 physical qubits using quantum LDPC codes",
+  "authors": [
+   "Paul Webster",
+   "Lucas Berent",
+   "Omprakash Chandra",
+   "Evan T. Hockings",
+   "Nou\u00e9dyn Baspin",
+   "Felix Thomsen",
+   "Samuel C. Smith",
+   "Lawrence Z. Cohen"
+  ],
+  "published": "2026-02-12T00:30:48Z",
+  "updated": "2026-05-05T14:58:57Z",
+  "summary": "The realisation of utility-scale quantum computing inextricably depends on the design of practical, low-overhead fault-tolerant architectures. We introduce the Pinnacle Architecture, which uses quantum low-density parity check (QLDPC) codes to allow for universal, fault-tolerant quantum computation with a spacetime overhead significantly smaller than that of any competing architecture. With this architecture, we show that 2048-bit RSA integers can be factored with fewer than one hundred thousand physical qubits, given a physical error rate of $10^{-3}$, code cycle time of $1$ microsecond and a reaction time of $10$ microseconds. We thereby demonstrate the feasibility of utility-scale quantum computing with an order of magnitude fewer physical qubits than has previously been believed necessary.",
+  "comment": "22 pages, 7 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2512.04429v1",
+  "title": "Combined Quantum and Post-Quantum Security Performance Under Finite Keys",
+  "authors": [
+   "Aman Gupta",
+   "Ravi Singh Adhikari",
+   "Anju Rani",
+   "Xiaoyu Ai",
+   "Robert Malaney"
+  ],
+  "published": "2025-12-04T03:52:08Z",
+  "updated": "2025-12-04T03:52:08Z",
+  "summary": "Recent advances in quantum-secure communication have highlighted the value of hybrid schemes that combine Quantum Key Distribution (QKD) with Post-Quantum Cryptography (PQC). Yet most existing hybrid designs omit realistic finite-key effects on QKD key rates and do not specify how to maintain security when both QKD and PQC primitives leak information through side-channels. These gaps limit the applicability of hybrid systems in practical, deployed networks. In this work, we advance a recently proposed hybrid QKD-PQC system by integrating tight finite-key security to the QKD primitive and improving the design for better scalability. This hybrid system employs an information-theoretically secure instruction sequence that determines the configurations of different primitives and thus ensures message confidentiality even when both the QKD and the PQC primitives are compromised. The novelty in our work lies in the implementation of the tightest finite-key security to date for the BBM92 protocol and the design improvements in the primitives of the hybrid system that ensure the processing time scales linearly with the size of secret instructions.",
+  "comment": "10 pages, 5 figures, 1 table",
+  "journal_ref": "IEEE International Conference on Quantum Communications, Networking, and Computing (QCNC) 2026 Kobe, Japan",
+  "doi": "10.1109/QCNC69040.2026.00024",
+  "categories": [
+   "quant-ph",
+   "cs.CR"
+  ]
+ },
+ {
+  "id": "2611.29583v1",
+  "title": "Feed-Forward Dimension Control for High-Dimensional Quantum Key Distribution over Time-Varying Airborne Free-Space Links",
+  "authors": [
+   "Murtuza Lemonwala",
+   "Laxima Niure Kandel"
+  ],
+  "published": "2026-11-22T16:12:41Z",
+  "updated": "2026-11-22T16:12:41Z",
+  "summary": "High-dimensional quantum key distribution tolerates more noise than qubit-based protocols, but the dimension that maximizes the secret key depends on turbulence, background light, device imperfections, and block size, all of which change during an airborne or satellite pass. Finite-size security analyses of high-dimensional protocols fix the dimension in advance, and the dimension-adaptive schemes reported so far have been analyzed only asymptotically. Here, a controller sets the dimension, acceptance thresholds, and key length of each block using only public data from earlier blocks. Each block is therefore a standard fixed-length protocol, and composable finite-key security against coherent attacks follows from sequential composition; an inaccurate channel model reduces the key rate but does not weaken security. The controller estimates turbulence from observed error rates, maximizes the expected key under forecast uncertainty, and recalibrates its model online. We evaluate it on a simulated entanglement-based orbital-angular-momentum link between an aircraft and a ground station, using Kolmogorov phase screens and the Hufnagel--Valley turbulence profile. Accounting for forecast uncertainty increases the key by 31\\%--47\\% relative to a naive planner. Over night, dawn, daytime, and model-mismatch scenarios, the recalibrated controller retains at least 98.8\\% of the key obtained with the best fixed dimension for each scenario, while every fixed dimension drops to 73.5\\% or less in at least one scenario. Running the link's measurement statistics on a superconducting quantum processor shows device errors close to a constant offset; with these errors included, the best daytime dimension changes from eight to four, and the controller adjusts accordingly.",
+  "comment": "13 pages",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CR",
+   "eess.SY"
+  ]
+ },
+ {
+  "id": "2611.23000v1",
+  "title": "Variable-length MDI QKD under source imperfections and local randomization over horizontal links",
+  "authors": [
+   "Gabriele Staffieri",
+   "Mart\u00ed Sales-Moragues",
+   "Carlos Pascual-Garc\u00eda"
+  ],
+  "published": "2026-11-17T16:14:48Z",
+  "updated": "2026-11-17T16:14:48Z",
+  "summary": "Quantum key distribution (QKD) provides security guarantees that hold despite device imperfections and finite-size effects. We address these challenges in measurement-device-independent (MDI) QKD, combining its intrinsic untrusted detection with an imperfection model for Alice's and Bob's sources via fidelity bounds. We establish variable-length general security under the Marginal-constrained Entropy Accumulation Theorem (MEAT), estimating the relevant R\u00e9nyi entropies through conic optimization. We evaluate our model under a horizontal channel link, reporting secret keys for blocks as small as n~3x10^4 rounds under atmosphere-free conditions, and show that compensating for unequal channel attenuation through appropriately chosen transmitted amplitudes improves performance in asymmetric configurations, enabling communication distances beyond 80 km for commercial satellite systems.",
+  "comment": "41 pages, 7 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "physics.optics"
+  ]
+ },
+ {
+  "id": "2603.08916v3",
+  "title": "The uncloneable bit exists",
+  "authors": [
+   "Archishna Bhattacharyya",
+   "Anne Broadbent",
+   "Eric Culf"
+  ],
+  "published": "2026-03-09T20:33:33Z",
+  "updated": "2026-12-06T20:16:30Z",
+  "summary": "We establish quantum uncloneable encryption with unconditional security admitting efficient encryption and decryption, preventing two non-communicating adversaries from simultaneously decrypting a single ciphertext - even when both are given the key. Our construction achieves security that approaches the ideal limit at a rate that is exponentially small in the security parameter, without employing any assumptions. Our proof invokes decoupling as the quantum extension of privacy amplification to account for randomness extraction in uncloneable encryption, which was the main obstacle to security. To implement this, the operational interpretation of the conditional min-entropy is invoked, and the accuracy of decoupling of the adversaries simultaneously from the honest party is established via a noncommutative extension of entanglement manipulation. Notably we also invoke unitary invariance of the shared entangled state and simplify the adversarial strategies by enforcing this symmetry. Crucially, this then rules out the sender being highly correlated with two non-communicating adversaries at once by an approximation property that we develop, for such unitarily invariant states, which yields a near-optimal bound on the probability of cloning. Consequently, no coordinated strategy beats random guessing of the encrypted bit, establishing unconditional uncloneability. This reveals the existence of an uncloneable bit in Nature and delineates a fundamental, physically enforced cryptographic primitive unavailable in classical settings.",
+  "comment": "32 pages, 2 figures. v3 corrects an error in v2, and retrieves inverse-exponential security of the uncloneable bit with efficient encryption and decryption. v2 corrected an error in v1, but didn't preserve efficient encryption/decryption. v1 presented inverse-exponential security with efficient encryption/decryption but contained a flaw. No AI-aid is used to establish any result at any stage",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2605.04915v3",
+  "title": "Optimal Error Exponents for Composite Sequential Quantum Hypothesis Testing",
+  "authors": [
+   "Jacob Paul Simpson",
+   "Efstratios Palias",
+   "Sharu Theresa Jose"
+  ],
+  "published": "2026-05-06T13:44:17Z",
+  "updated": "2026-08-10T18:47:40Z",
+  "summary": "We study the composite sequential quantum hypothesis testing (SQHT) problem, where the objective is to distinguish a null quantum state from a set of alternative quantum states. We propose a mixture-sequential quantum probability ratio test that adaptively selects measurements based on the current mixture estimate of the alternative set, and stops upon the first threshold crossing of the mixture log-likelihood ratio. Under an expected sample size constraint, we show that our proposed strategy simultaneously achieves the Type-I and (worst-case) Type-II error exponents, characterized by the minimal measured relative entropies between the null state and the alternative set. We further establish a matching converse, thereby characterizing the optimal error exponent region. Finally, our results show that achieving vanishing error probabilities in composite SQHT requires an expected sample complexity at least as large as that of sequential testing between two fixed states.",
+  "comment": "Accepted to ITW 2026",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.IT",
+   "math.ST"
+  ]
+ },
+ {
+  "id": "2603.19340v6",
+  "title": "Benchmarking NIST-Standardised ML-KEM and ML-DSA on ARM Cortex-M0+: Latency, Rejection-Sampling Variance, and Memory on the RP2040",
+  "authors": [
+   "Rojin Chhetri",
+   "Sijan Dhakal",
+   "Asmita Gautam"
+  ],
+  "published": "2026-03-19T11:27:29Z",
+  "updated": "2026-08-11T13:20:11Z",
+  "summary": "Internet of Things devices with 10 to 20 year lifespans need post-quantum migration, yet the finalised NIST standards remain sparsely benchmarked on the most constrained 32-bit ARM class. We present, to our knowledge, the first isolated algorithm-level benchmarks of ML-KEM (FIPS 203) and ML-DSA (FIPS 204) on ARM Cortex-M0+: all six parameter sets on the RP2040 at 125 MHz, using PQClean reference C. A full ML-KEM-512 key exchange completes in 35.7 ms, 17x faster than an mbedTLS ECDH P-256 baseline on the same hardware. ML-DSA signing varies widely under rejection sampling (coefficient of variation 66.0 to 73.5%), and we recover the rejection-sampling iteration count of individual signatures from wall-clock time alone, a timing side channel that reveals attempt counts but not their content. The Cortex-M0+ incurs only a roughly 2.0x slowdown relative to published Cortex-M4 reference C despite lacking a 64-bit multiplier, DSP, and SIMD instructions. A second physical RP2040 agrees to within 0.075%, showing that build configuration, not silicon, dominates measurement variance. All code and data are released as an open-source benchmark suite.",
+  "comment": "21 pages, 6 figures, 12 tables. Code and data available at https://github.com/rojinc/pqc-cortex-m0-benchmark",
+  "journal_ref": null,
+  "doi": "10.5281/zenodo.19393777",
+  "categories": [
+   "cs.CR",
+   "cs.AR",
+   "cs.PF"
+  ]
+ },
+ {
+  "id": "2610.27332v1",
+  "title": "Orchestrating Key Scarcity: Global Capacity Allocation in Hybrid QKD-PQC Networks",
+  "authors": [
+   "Pablo P. Rejo",
+   "Manuel Fern\u00e1ndez-Veiga",
+   "Ana Fern\u00e1ndez-Vilas",
+   "Diego Cajaraville-Aboy",
+   "Javier Vecino-Pe\u00f1as",
+   "Rebeca P. D\u00edaz-Redondo"
+  ],
+  "published": "2026-10-19T21:50:31Z",
+  "updated": "2026-10-19T21:50:31Z",
+  "summary": "This article presents a Distributed Key Management System (DKMS) that provisions quantum-safe symmetric encryption keys to applications across a network. To overcome the distance and rate limitations inherent to Quantum Key Distribution (QKD), the architecture adopts a hybrid design: it utilizes multi-hop trusted relays for physical key transport, while applying an end-to-end Post-Quantum Cryptography (PQC) layer to ensure the relayed key material remains strictly protected from intermediate nodes. Because QKD transforms key generation into a scarce physical resource, managing unpredictable application demands poses a critical capacity allocation problem. The core contribution of this work is an SDN-driven control plane that globally orchestrates the network. Rather than relying on vulnerable hop-by-hop capacity reservations, a central controller simultaneously computes optimal filling rates and multipath routing for all per-peer key buffers. This global orchestration ensures that no application is starved and that all key buffers synchronize their filling processes. Evaluated on a Kubernetes-based digital twin across five distinct network topologies, the controller successfully filled all key buffers to capacity in under six minutes. Furthermore, under deliberately excessive demand, the network demonstrated graceful degradation, safely rejecting excess requests through controlled rate-limiting rather than experiencing catastrophic failure.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2610.11428v1",
+  "title": "Experimental Measurement-Device-Independent Quantum Key distribution with Flawed State-Preparation over 300 km",
+  "authors": [
+   "Yi-Fei Lu",
+   "Yan-Yang Zhou",
+   "Yang Wang",
+   "Yu Zhou",
+   "Xiao-Lei Jiang",
+   "Xin-Hang Li",
+   "Hai-Tao Wang",
+   "Yan-Mei Zhao",
+   "Jia-Ji Li",
+   "Chun Zhou",
+   "Hong-Wei Li",
+   "Lin-Jie Zhou",
+   "Wan-Su Bao"
+  ],
+  "published": "2026-10-08T07:53:42Z",
+  "updated": "2026-10-08T07:53:42Z",
+  "summary": "Quantum key distribution (QKD) promises theoretically secure communication. However, it encounters challenges in implementation security and performance due to inevitable device imperfections. Since the proposal of measurement-device-independent (MDI) QKD, the critical step toward practical security is to secure QKD with imperfect sources. The source imperfections manifest as state-preparation uncertainty (SPU) in various aspects, e.g., encoding uncertainty, intensity fluctuation, and imperfect vacuum states. Here, we perform an MDI-QKD experiment and achieve both high practical security and superior performance. We address the general form of SPU and guarantee a tight estimation of the secret key rate based on the operator dominance method. We achieve secure key distribution over 303.37 km, which not only represents the farthest distance in experiments involving SPU but also considers the most SPU scenarios. Our experimental results represent a significant step toward promoting practical and secure quantum communication.",
+  "comment": null,
+  "journal_ref": "EPJ Quantum Technology, 2025, 12(1): 103",
+  "doi": "10.1140/epjqt/s40507-025-00408-4",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2612.06471v1",
+  "title": "Efficient estimation and verification of quantum properties by stopping early",
+  "authors": [
+   "Oliver Hart",
+   "Cristina C\u00eerstoiu"
+  ],
+  "published": "2026-12-03T19:45:03Z",
+  "updated": "2026-12-03T19:45:03Z",
+  "summary": "Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal concentration bounds can lead to excess sampling. Using recent statistical techniques for confidence sequences, which generalize confidence intervals to be valid uniformly over time, we introduce adaptive stopping rules to estimate ground-state energies, state and channel fidelities, and observables under dynamical time evolution. These stopping rules sequentially process shots as they are generated by a quantum computer, decide when to terminate the experiment and return estimates with rigorous statistical accuracy guarantees. We compare early stopping rules based on empirical-Bernstein plugin methods, betting, and union-bound strategies, and introduce accuracy-dependent plugins that achieve the largest measurement reductions. Compared to preallocation via universal bounds, early stopping consistently leads to an order-of-magnitude reduction in the number of measurements required to obtain chemical accuracy statistically for molecular ground-state energies, 2-5$\\times$ reductions to estimate dynamical observables, and enables relative-accuracy fidelity estimation with samples scaling inversely with infidelity for stabilizer states or channels. We also show that early stopping can offset quasiprobabilistic gate synthesis overhead given by universal sampling bounds.",
+  "comment": "25 pages, 7 figures",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2612.22251v1",
+  "title": "QAHR: QBER-Budgeted Online Routing in Hybrid-QKD Networks",
+  "authors": [
+   "Suvajyoti Biswas",
+   "Neel Kanth Kundu",
+   "Pankaj Kumar"
+  ],
+  "published": "2026-12-14T13:33:08Z",
+  "updated": "2026-12-14T13:33:08Z",
+  "summary": "Hybrid Quantum Key Distribution (QKD) networks combine trusted-relay (TR), entanglement-swapping repeater (REP), and optical-bypass (OB) forwarding actions, so routing must jointly select a physical path and the forwarding role of each intermediate node under end-to-end Quantum Bit Error Rate (QBER) and module constraints. Existing approaches either optimize trust placement offline or route online under a fixed trust model, even though residual QBER headroom must be part of the routing state rather than a post-hoc feasibility check. We formulate this as the Joint Routing and Trust Assignment (JRTA) problem and propose QBER-budgeted Adaptive Hybrid Routing (QAHR), an expanded-state online algorithm that tracks residual QBER headroom, bottleneck secret-key rate (SKR), and module usage during search while jointly evaluating TR, REP, and OB actions. Across four topologies, QAHR consistently improves request acceptance over the evaluated baselines. On a 49-node grid, QAHR raises acceptance from 23% to 88%, sustains 83.2% with only 2 modules/node, matches exhaustive enumeration on all 24 tractable single-request instances, and averages 42 ms per decision. These results support real-time hybrid-QKD network control within the modeled operating conditions.",
+  "comment": "7 pages, 3 figures, 5 tables. Accepted at IEEE ANTS 2026",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "eess.SP",
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2612.33042v1",
+  "title": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon",
+  "authors": [
+   "Vijay Dahiphale"
+  ],
+  "published": "2026-12-20T09:07:01Z",
+  "updated": "2026-12-20T09:07:01Z",
+  "summary": "Large language models now generate cryptographic code, and NIST has standardized the post-quantum ML-KEM as FIPS 203 and the lightweight Ascon as SP 800-232, replacing the round-three Kyber and Ascon v1.2 submissions. With CryptoCTBench, a benchmark for LLM-generated implementations of both standards, we ask whether models implement the superseded versions, whether their correct code is constant-time on the processors it targets, whether prompting helps, and whether a passing self-test can hide a broken cipher. In short, the flagship models mostly write correct code, but correct is not the same as constant-time. We collected 780 generations of C code for Ascon-AEAD128 and ML-KEM-768 from 13 model entries under 3 prompt conditions, tested them against pinned vectors of both versions and for silent breakage, and checked the correct ones for divides on secret data per target, Valgrind taint and emulated Cortex-M0 cycle counts. The flagship models, chosen before the run, passed every official vector in 17 to 20 of 20 zero-shot samples, and none of the 556 samples that built and ran consistently implemented a superseded version. On an emulated Cortex-M0, 48.8% of the correct ML-KEM samples (-Os builds) had an input-dependent cycle count, and a rule for division on secret data found a divide that the Cortex-M0 keeps even at -O2 in 46.3% of them, where gcc on x86-64 keeps 1.7%; at -Os x86-64 keeps one in 52.9%. In the models that rarely wrote correct code, a passing self-test meant little: every sample of gpt-oss-120b and GPT-4o that passed its own test fails the official vectors, and 14 of gpt-oss-120b's 18 and 13 of GPT-4o's 13 such samples carry a breakage flag. We release the harness, prompts and data as CryptoCTBench, with the generated code marked as insecure.",
+  "comment": "14 pages, 5 figures, 12 tables",
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "cs.CR",
+   "cs.SE"
+  ]
+ },
+ {
+  "id": "2308.06572v3",
+  "title": "An Efficient Quantum Factoring Algorithm",
+  "authors": [
+   "Oded Regev"
+  ],
+  "published": "2023-08-12T13:57:38Z",
+  "updated": "2024-01-07T12:57:45Z",
+  "summary": "We show that $n$-bit integers can be factorized by independently running a quantum circuit with $\\tilde{O}(n^{3/2})$ gates for $\\sqrt{n}+4$ times, and then using polynomial-time classical post-processing. The correctness of the algorithm relies on a number-theoretic heuristic assumption reminiscent of those used in subexponential classical factorization algorithms. It is currently not clear if the algorithm can lead to improved physical implementations in practice.",
+  "comment": null,
+  "journal_ref": null,
+  "doi": null,
+  "categories": [
+   "quant-ph",
+   "cs.CC"
+  ]
+ },
+ {
+  "id": "2303.15795v1",
+  "title": "Experimental Twin-Field Quantum Key Distribution Over 1000 km Fiber Distance",
+  "authors": [
+   "Yang Liu",
+   "Wei-Jun Zhang",
+   "Cong Jiang",
+   "Jiu-Peng Chen",
+   "Chi Zhang",
+   "Wen-Xin Pan",
+   "Di Ma",
+   "Hao Dong",
+   "Jia-Min Xiong",
+   "Cheng-Jun Zhang",
+   "Hao Li",
+   "Rui-Chun Wang",
+   "Jun Wu",
+   "Teng-Yun Chen",
+   "Lixing You",
+   "Xiang-Bin Wang",
+   "Qiang Zhang",
+   "Jian-Wei Pan"
+  ],
+  "published": "2023-03-28T07:59:59Z",
+  "updated": "2023-03-28T07:59:59Z",
+  "summary": "Quantum key distribution (QKD) aims to generate secure private keys shared by two remote parties. With its security being protected by principles of quantum mechanics, some technology challenges remain towards practical application of QKD. The major one is the distance limit, which is caused by the fact that a quantum signal cannot be amplified while the channel loss is exponential with the distance for photon transmission in optical fiber. Here using the 3-intensity sending-or-not-sending protocol with the actively-odd-parity-pairing method, we demonstrate a fiber-based twin-field QKD over 1002 km. In our experiment, we developed a dual-band phase estimation and ultra-low noise superconducting nanowire single-photon detectors to suppress the system noise to around 0.02 Hz. The secure key rate is $9.53\\times10^{-12}$ per pulse through 1002 km fiber in the asymptotic regime, and $8.75\\times10^{-12}$ per pulse at 952 km considering the finite size effect. Our work constitutes a critical step towards the future large-scale quantum network.",
+  "comment": "47 pages, 17 figures",
+  "journal_ref": "Phys. Rev. Lett. 130, 210801 (2023)",
+  "doi": "10.1103/PhysRevLett.130.210801",
+  "categories": [
+   "quant-ph"
+  ]
+ },
+ {
+  "id": "2309.09650v3",
+  "title": "Device-independent quantum key distribution with arbitrarily small nonlocality",
+  "authors": [
+   "Lewis Wooltorton",
+   "Peter Brown",
+   "Roger Colbeck"
+  ],
+  "published": "2023-09-18T10:34:56Z",
+  "updated": "2024-05-24T09:43:15Z",
+  "summary": "Device-independent quantum key distribution (DIQKD) allows two users to set up shared cryptographic key without the need to trust the quantum devices used. Doing so requires nonlocal correlations between the users. However, in [Phys. Rev. Lett. 127, 050503 (2021)] it was shown that for known protocols nonlocality is not always sufficient, leading to the question of whether there is a fundamental lower bound on the minimum amount of nonlocality needed for any DIQKD implementation. Here we show that no such bound exists, giving schemes that achieve key with correlations arbitrarily close to the local set. Furthermore, some of our constructions achieve the maximum of 1 bit of key per pair of entangled qubits. We achieve this by studying a family of Bell-inequalities that constitute all self-tests of the maximally entangled state with a single linear Bell expression. Within this family there exist non-local correlations with the property that one pair of inputs yield outputs arbitrarily close to perfect key. Such correlations exist for a range of Clauser-Horne-Shimony-Holt (CHSH) values, including those arbitrarily close to the classical bound. Finally, we show the existence of quantum correlations that can generate both perfect key and perfect randomness simultaneously, whilst also displaying arbitrarily small CHSH violation; this opens up the possibility of a new class of cryptographic protocol.",
+  "comment": "5 + 15 pages, 2 figures v3: minor updates",
+  "journal_ref": "Physical Review Letters 132 210802 (2024)",
+  "doi": "10.1103/PhysRevLett.132.210802",
+  "categories": [
+   "quant-ph"
+  ]
+ }
+]

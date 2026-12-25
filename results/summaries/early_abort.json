@@ -1,0 +1,116 @@
+{
+ "QCRIT": 0.09463663301565917,
+ "ALPHA": 1e-06,
+ "ELL": 1000000.0,
+ "NMAX": 100000000.0,
+ "rows": [
+  {
+   "f": 0.0,
+   "q": 0.02,
+   "p_abort_early": 0.0,
+   "mean_t_abort": null,
+   "median_t_abort": null,
+   "p_key": 1.0,
+   "mean_t_key": 2001843.741,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.1,
+   "q": 0.043000000000000003,
+   "p_abort_early": 0.0,
+   "mean_t_abort": null,
+   "median_t_abort": null,
+   "p_key": 1.0,
+   "mean_t_key": 3244610.716,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.2,
+   "q": 0.066,
+   "p_abort_early": 0.0,
+   "mean_t_abort": null,
+   "median_t_abort": null,
+   "p_key": 1.0,
+   "mean_t_key": 6369785.026,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.3,
+   "q": 0.089,
+   "p_abort_early": 0.0,
+   "mean_t_abort": null,
+   "median_t_abort": null,
+   "p_key": 1.0,
+   "mean_t_key": 29301483.5475,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.35,
+   "q": 0.10049999999999999,
+   "p_abort_early": 1.0,
+   "mean_t_abort": 11123995.329,
+   "median_t_abort": 10801413.0,
+   "p_key": 0.0,
+   "mean_t_key": null,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.4,
+   "q": 0.112,
+   "p_abort_early": 1.0,
+   "mean_t_abort": 1271170.6455,
+   "median_t_abort": 1223099.0,
+   "p_key": 0.0,
+   "mean_t_key": null,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.5,
+   "q": 0.135,
+   "p_abort_early": 1.0,
+   "mean_t_abort": 240368.0715,
+   "median_t_abort": 231765.0,
+   "p_key": 0.0,
+   "mean_t_key": null,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.6,
+   "q": 0.158,
+   "p_abort_early": 1.0,
+   "mean_t_abort": 100885.723,
+   "median_t_abort": 96971.0,
+   "p_key": 0.0,
+   "mean_t_key": null,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 0.8,
+   "q": 0.20400000000000001,
+   "p_abort_early": 1.0,
+   "mean_t_abort": 36745.5785,
+   "median_t_abort": 35321.0,
+   "p_key": 0.0,
+   "mean_t_key": null,
+   "p_undecided_at_Nmax": 0.0
+  },
+  {
+   "f": 1.0,
+   "q": 0.25,
+   "p_abort_early": 1.0,
+   "mean_t_abort": 20046.836,
+   "median_t_abort": 19500.0,
+   "p_key": 0.0,
+   "mean_t_key": null,
+   "p_undecided_at_Nmax": 0.0
+  }
+ ],
+ "false_abort": {
+  "looks": 467,
+  "alpha": 0.01,
+  "q_threshold": 0.0205,
+  "false_abort_anytime_mix": 0.00075,
+  "false_abort_naive_cp_all_looks": 0.0874,
+  "false_abort_cp_last_look_only": 0.00035
+ }
+}

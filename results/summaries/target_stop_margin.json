@@ -1,0 +1,82 @@
+[
+ {
+  "q": 0.005,
+  "N95_oracle": 1491192.659637422,
+  "N95_over_det_mix": 1.010377543352063,
+  "blk95_mean": 1553822.064,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.958,
+  "seq_over_det": 1.010352443939768,
+  "blk95_over_det": 1.0528129344549473
+ },
+ {
+  "q": 0.01,
+  "N95_oracle": 1652190.592772967,
+  "N95_over_det_mix": 1.0107218667522821,
+  "blk95_mean": 1734799.5,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.95,
+  "seq_over_det": 1.0098716071143587,
+  "blk95_over_det": 1.0612575793317485
+ },
+ {
+  "q": 0.02,
+  "N95_oracle": 2004544.3785627212,
+  "N95_over_det_mix": 1.0110985276181796,
+  "blk95_mean": 2098757.568,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.953,
+  "seq_over_det": 1.0104449852687811,
+  "blk95_over_det": 1.0586199584934326
+ },
+ {
+  "q": 0.03,
+  "N95_oracle": 2445673.3377441247,
+  "N95_over_det_mix": 1.012308751256266,
+  "blk95_mean": 2528825.882,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.966,
+  "seq_over_det": 1.0103223164392554,
+  "blk95_over_det": 1.0467271042473856
+ },
+ {
+  "q": 0.04,
+  "N95_oracle": 3036180.7204032764,
+  "N95_over_det_mix": 1.0138390805440638,
+  "blk95_mean": 3139410.12,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.966,
+  "seq_over_det": 1.0097865249620634,
+  "blk95_over_det": 1.0483093605471452
+ },
+ {
+  "q": 0.05,
+  "N95_oracle": 3880279.663741912,
+  "N95_over_det_mix": 1.0152321938291602,
+  "blk95_mean": 4058771.834,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.954,
+  "seq_over_det": 1.009900704556691,
+  "blk95_over_det": 1.061932693096189
+ },
+ {
+  "q": 0.06,
+  "N95_oracle": 5197682.433050601,
+  "N95_over_det_mix": 1.0166357512306945,
+  "blk95_mean": 5519938.284,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.938,
+  "seq_over_det": 1.0101079481038393,
+  "blk95_over_det": 1.0796670778533457
+ },
+ {
+  "q": 0.07,
+  "N95_oracle": 7554771.777851676,
+  "N95_over_det_mix": 1.0196496060555704,
+  "blk95_mean": 7985392.947,
+  "blk95_success": 1.0,
+  "blk95_first_block_ok": 0.943,
+  "seq_over_det": 1.0104617226436252,
+  "blk95_over_det": 1.0777695226318111
+ }
+]

@@ -1,0 +1,26 @@
+{
+ "eps": 0.001,
+ "trials": 100000,
+ "iid": {
+  "mix": {
+   "fail_any_466": 4e-05,
+   "fail_any_11": 1e-05,
+   "fail_last": 0.0,
+   "failures_466": 4
+  },
+  "bin": {
+   "fail_any_466": 0.00409,
+   "fail_any_11": 0.0008,
+   "fail_last": 0.00012,
+   "failures_466": 409
+  }
+ },
+ "target_aware": {
+  "stopped": 1.0,
+  "median_tau": 276980.0,
+  "mix_fail_at_stop": 0.0,
+  "bin_fail_at_stop": 0.00235,
+  "mix_fail_any_before_stop": 0.0011,
+  "bin_fail_any_before_stop": 0.01935
+ }
+}

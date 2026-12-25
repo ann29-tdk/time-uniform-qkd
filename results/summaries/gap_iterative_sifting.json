@@ -1,0 +1,30 @@
+{
+ "0.5": {
+  "fail_serfling_first_mX": 0.0175,
+  "fail_serfling_all_tests": 0.0,
+  "fail_mixture_all_tests": 0.0,
+  "fail_mixture_first_mX": 1.0,
+  "mean_rounds": 370471.8,
+  "mean_key_rounds": 300081.886,
+  "mean_test_rounds": 3704.4795,
+  "qber_first_mX": 0.019999333333333334,
+  "qber_all_tests": 0.041837290936779764,
+  "phase_error_rate": 0.04181485280896712,
+  "serf_first_bound_rate": 0.04784641494443804,
+  "mix_all_bound_rate": 0.06003160747489061
+ },
+ "1.0": {
+  "fail_serfling_first_mX": 1.0,
+  "fail_serfling_all_tests": 0.0,
+  "fail_mixture_all_tests": 0.0,
+  "fail_mixture_first_mX": 1.0,
+  "mean_rounds": 370465.6,
+  "mean_key_rounds": 300080.656,
+  "mean_test_rounds": 3703.8015,
+  "qber_first_mX": 0.020055166666666666,
+  "qber_all_tests": 0.06358178462845107,
+  "phase_error_rate": 0.06368265885291999,
+  "serf_first_bound_rate": 0.047902248842800144,
+  "mix_all_bound_rate": 0.08577834770727678
+ }
+}

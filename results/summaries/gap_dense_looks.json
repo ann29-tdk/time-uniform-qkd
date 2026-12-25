@@ -1,0 +1,32 @@
+[
+ {
+  "q": 0.01,
+  "looks_ratio": 1.005,
+  "dense_mean": 1639065.542,
+  "dense_lo": 1638226.1415090885,
+  "dense_hi": 1639904.9424909113,
+  "dense_over_ideal_pct": 0.26926624483119,
+  "dense_p95_over_ideal_pct": 1.5745166653318599,
+  "reached": 1.0
+ },
+ {
+  "q": 0.03,
+  "looks_ratio": 1.005,
+  "dense_mean": 2422585.758,
+  "dense_lo": 2420951.4668815564,
+  "dense_hi": 2424220.0491184434,
+  "dense_over_ideal_pct": 0.2752381376606383,
+  "dense_p95_over_ideal_pct": 1.9170133767685282,
+  "reached": 1.0
+ },
+ {
+  "q": 0.05,
+  "looks_ratio": 1.005,
+  "dense_mean": 3830708.106,
+  "dense_lo": 3827141.9445041907,
+  "dense_hi": 3834274.2674958096,
+  "dense_over_ideal_pct": 0.22623448288130454,
+  "dense_p95_over_ideal_pct": 2.4420517520382656,
+  "reached": 1.0
+ }
+]

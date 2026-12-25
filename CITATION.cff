@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite them with the data below.
+title: "Time-uniform phase-error estimation and adaptive stopping for finite-key decoy-state quantum key distribution: code and results"
+abstract: "Code, notebooks, result tables, Monte Carlo outputs and figures of the paper Time-uniform phase-error estimation and adaptive stopping for finite-key decoy-state quantum key distribution. The repository contains the time-uniform and baseline phase-error bounds, the decoy-state, fibre and satellite-pass models, the script that reruns the experiments and draws the figures, the notebooks of the analysis with their printed outputs, and the screening of 90 papers behind the related work."
+type: software
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: https://github.com/ann29-tdk/time-uniform-qkd
+authors:
+  - family-names: Thakur
+    given-names: Anurag Kumar
+    affiliation: Department of Computer Science and Engineering, Birla Institute of Technology, Mesra, Ranchi, India
+  - family-names: Mehta
+    given-names: Ravishankar
+    affiliation: Department of Computer Science and Engineering, Birla Institute of Technology, Mesra, Ranchi, India
+keywords:
+  - quantum key distribution
+  - finite-key analysis
+  - decoy-state BB84
+  - phase-error estimation
+  - time-uniform confidence sequences
+  - adaptive stopping
+  - satellite quantum communication

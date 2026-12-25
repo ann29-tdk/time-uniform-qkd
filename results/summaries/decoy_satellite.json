@@ -1,0 +1,40 @@
+{
+ "ELL": 1500000.0,
+ "delta_range_db": [
+  0.0,
+  3.0
+ ],
+ "looks_per_pass": 20,
+ "pulses_per_pass": 30000000000.0,
+ "sequential": {
+  "mean": 2.61675,
+  "lo": 2.56764014332329,
+  "hi": 2.66585985667671,
+  "p95": 3.5,
+  "finished": 1.0
+ },
+ "block_optimistic_2": {
+  "mean": 3.98,
+  "lo": 3.893362574433609,
+  "hi": 4.066637425566391,
+  "p95": 6.0,
+  "finished": 1.0,
+  "first_block_ok": 0.1025
+ },
+ "block_nominal_3": {
+  "mean": 3.66,
+  "lo": 3.5380590652038975,
+  "hi": 3.781940934796103,
+  "p95": 6.0,
+  "finished": 1.0,
+  "first_block_ok": 0.78
+ },
+ "block_pessimistic_5": {
+  "mean": 5.0,
+  "lo": 5.0,
+  "hi": 5.0,
+  "p95": 5.0,
+  "finished": 1.0,
+  "first_block_ok": 1.0
+ }
+}

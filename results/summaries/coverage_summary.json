@@ -1,0 +1,120 @@
+{
+ "iid": {
+  "mix": {
+   "fail_any_466": 0.0013,
+   "fail_any_11": 0.0,
+   "fail_last": 0.0
+  },
+  "fixed": {
+   "fail_any_466": 0.00155,
+   "fail_any_11": 0.00035,
+   "fail_last": 0.0
+  },
+  "bin": {
+   "fail_any_466": 0.04355,
+   "fail_any_11": 0.0113,
+   "fail_last": 0.0021
+  },
+  "kato": {
+   "fail_any_466": 0.0044,
+   "fail_any_11": 0.00075,
+   "fail_last": 0.00015
+  },
+  "serf": {
+   "fail_any_466": 0.0,
+   "fail_any_11": 0.0,
+   "fail_last": 0.0
+  }
+ },
+ "drift": {
+  "mix": {
+   "fail_any_466": 0.00165,
+   "fail_any_11": 0.0002,
+   "fail_last": 0.0
+  },
+  "fixed": {
+   "fail_any_466": 0.001,
+   "fail_any_11": 0.00015,
+   "fail_last": 0.0
+  },
+  "bin": {
+   "fail_any_466": 0.04785,
+   "fail_any_11": 0.01115,
+   "fail_last": 0.00245
+  },
+  "kato": {
+   "fail_any_466": 0.00445,
+   "fail_any_11": 0.00075,
+   "fail_last": 0.0002
+  },
+  "serf": {
+   "fail_any_466": 0.0,
+   "fail_any_11": 0.0,
+   "fail_last": 0.0
+  }
+ },
+ "adaptive": {
+  "mix": {
+   "fail_any_466": 0.0015,
+   "fail_any_11": 0.0001,
+   "fail_last": 0.0
+  },
+  "fixed": {
+   "fail_any_466": 0.0019,
+   "fail_any_11": 0.0004,
+   "fail_last": 0.0
+  },
+  "bin": {
+   "fail_any_466": 0.04125,
+   "fail_any_11": 0.01165,
+   "fail_last": 0.002
+  },
+  "kato": {
+   "fail_any_466": 0.00535,
+   "fail_any_11": 0.00105,
+   "fail_last": 0.00015
+  },
+  "serf": {
+   "fail_any_466": 0.0,
+   "fail_any_11": 0.0,
+   "fail_last": 0.0
+  }
+ },
+ "quota": {
+  "mix": {
+   "fail_any_466": 0.00115,
+   "fail_any_11": 5e-05,
+   "fail_last": 0.0,
+   "fail_at_quota_stop": 5e-05,
+   "stopped": 1.0
+  },
+  "fixed": {
+   "fail_any_466": 0.0014,
+   "fail_any_11": 0.0001,
+   "fail_last": 0.0,
+   "fail_at_quota_stop": 0.0,
+   "stopped": 1.0
+  },
+  "bin": {
+   "fail_any_466": 0.0505,
+   "fail_any_11": 0.0135,
+   "fail_last": 0.00235,
+   "fail_at_quota_stop": 0.0017,
+   "stopped": 1.0
+  },
+  "kato": {
+   "fail_any_466": 0.00255,
+   "fail_any_11": 0.00025,
+   "fail_last": 0.0,
+   "fail_at_quota_stop": 0.0,
+   "stopped": 1.0
+  },
+  "serf": {
+   "fail_any_466": 0.0,
+   "fail_any_11": 0.0,
+   "fail_last": 0.0,
+   "fail_at_quota_stop": 0.0,
+   "stopped": 1.0
+  }
+ }
+}

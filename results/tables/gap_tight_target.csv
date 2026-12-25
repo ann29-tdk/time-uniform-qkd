@@ -1,0 +1,3 @@
+method,eps,trials,fail_any_466,fail_any_11,fail_last,failures_466
+mix,0.001,100000,4e-05,1e-05,0.0,4
+bin,0.001,100000,0.00409,0.0008,0.00012,409
